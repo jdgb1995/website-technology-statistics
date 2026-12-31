@@ -1,0 +1,101 @@
+name,categories,websites,month
+Google Analytics,Analytics,7352580,2026-12
+Facebook Pixel,Analytics,2412645,2026-12
+Cloudflare Browser Insights,Analytics; RUM,2017358,2026-12
+Google Ads Conversion Tracking,Analytics,1890214,2026-12
+Site Kit,Analytics; WordPress plugins,1008660,2026-12
+Microsoft Clarity,Analytics,883614,2026-12
+Yandex.Metrika,Analytics,428197,2026-12
+Snowplow Analytics,Analytics; IaaS,323270,2026-12
+Matomo Analytics,Analytics,298459,2026-12
+TikTok Pixel,Analytics,268065,2026-12
+Hotjar,Analytics,224853,2026-12
+Linkedin Insight Tag,Analytics,203574,2026-12
+MonsterInsights,Analytics; WordPress plugins,159266,2026-12
+Datadog,Analytics; RUM,149161,2026-12
+PixelYourSite,Analytics; WordPress plugins,122385,2026-12
+HubSpot Analytics,Analytics,101450,2026-12
+Google Call Conversion Tracking,Analytics,97849,2026-12
+Naver Analytics,Analytics,97261,2026-12
+Plausible,Analytics,84800,2026-12
+Vercel Analytics,Analytics,83699,2026-12
+Quantcast Measure,Analytics,72090,2026-12
+Pinterest Conversion Tag,Analytics,69027,2026-12
+Umami,Analytics,60847,2026-12
+comScore,Analytics,55189,2026-12
+PostHog,Analytics,49536,2026-12
+Crazy Egg,Analytics,49224,2026-12
+Adobe Analytics,Analytics,46596,2026-12
+Contentsquare,A/B Testing; Analytics,42414,2026-12
+Google Analytics Enhanced eCommerce,Analytics,40905,2026-12
+VK Pixel,Analytics,38946,2026-12
+CallRail,Analytics,37920,2026-12
+Google Analytics for WooCommerce,Analytics; WordPress plugins,37503,2026-12
+Liveinternet,Analytics,36866,2026-12
+Vercel Speed Insights,Analytics,36626,2026-12
+Mixpanel,Analytics,36165,2026-12
+BugSnag,Analytics; Issue trackers,33719,2026-12
+Ahrefs,Analytics; SEO,32831,2026-12
+Baidu Analytics (百度统计),Analytics,32705,2026-12
+Statcounter,Analytics,28174,2026-12
+VWO,A/B Testing; Analytics,24190,2026-12
+Ahoy,Analytics,23566,2026-12
+Azure Monitor,Analytics; Performance,22886,2026-12
+Sift,Analytics; Security,21214,2026-12
+Amplitude,Analytics,20730,2026-12
+Pendo,Analytics; User onboarding,19940,2026-12
+Leadfeeder,Analytics,19935,2026-12
+ExactMetrics,Analytics; WordPress plugins,19327,2026-12
+Lucky Orange,Analytics,15124,2026-12
+Siteimprove,Analytics,14961,2026-12
+Mouse Flow,Analytics,14386,2026-12
+Gauges,Analytics,14138,2026-12
+Sensors Data,Analytics,14089,2026-12
+Adjust,Analytics,13790,2026-12
+Koko Analytics,Analytics; WordPress plugins,12881,2026-12
+Smartlook,Analytics,12648,2026-12
+Dynatrace,Analytics,12545,2026-12
+Fathom,Analytics,12433,2026-12
+Roistat,A/B Testing; Analytics,12078,2026-12
+FullStory,Analytics,11718,2026-12
+Leadinfo,Analytics,10783,2026-12
+Clicky,Analytics,10450,2026-12
+Piwik PRO Core,Analytics,10429,2026-12
+CallTrackingMetrics,Analytics,10090,2026-12
+Elastic APM,Analytics; Issue trackers; RUM,9676,2026-12
+Kwai pixel,Analytics,9539,2026-12
+Braze,Analytics; Marketing automation,8724,2026-12
+Burst,Analytics,7939,2026-12
+Gemius,Analytics,7745,2026-12
+Heap,Analytics,7356,2026-12
+Ezoic,Advertising; Analytics,7112,2026-12
+Quora Pixel,Analytics,5846,2026-12
+Etracker,A/B Testing; Analytics,5821,2026-12
+51.LA,Analytics,5780,2026-12
+Chartbeat,Analytics,5296,2026-12
+The Hotels Network,Analytics; Personalisation,5235,2026-12
+PayPal Marketing Solutions,Analytics; Marketing automation,5126,2026-12
+Marfeel,Advertising; Analytics,5002,2026-12
+Hyros,Analytics,4976,2026-12
+Demandbase,Analytics; Personalisation,4914,2026-12
+Invoca,Analytics; Marketing automation,4913,2026-12
+Simple Analytics,Analytics,4597,2026-12
+Monsido,Accessibility; Analytics; Cookie compliance,4559,2026-12
+Tinybird,Analytics,4462,2026-12
+Parse.ly,Analytics,4367,2026-12
+CNZZ,Analytics,4133,2026-12
+ShinyStat,Analytics,4083,2026-12
+Zipkin,Analytics,3953,2026-12
+Medallia,Analytics; Issue trackers; Surveys,3867,2026-12
+GoatCounter,Analytics,3671,2026-12
+LogRocket,Analytics,3427,2026-12
+Appsflyer,Analytics,3418,2026-12
+Inspectlet,Analytics,3296,2026-12
+Signifyd,Analytics; Security,3269,2026-12
+WP-Statistics,Analytics; WordPress plugins,3201,2026-12
+Branch,Analytics; Marketing automation,3074,2026-12
+Zoominfo,Analytics,3050,2026-12
+Elevar,Analytics,2775,2026-12
+Dotdigital,Analytics; Marketing automation,2718,2026-12
+Decibel,A/B Testing; Analytics,2701,2026-12
+Profitwell,Analytics,2689,2026-12

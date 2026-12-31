@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jdgb1995.github.io/website-technology-statistics/sitemap.xml

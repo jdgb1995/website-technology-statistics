@@ -1,0 +1,3339 @@
+name,categories,websites,month
+Open Graph,Miscellaneous,10553686,2026-12
+jQuery,JavaScript libraries,8768237,2026-12
+Google Analytics,Analytics,7352580,2026-12
+Cloudflare,CDN,7239924,2026-12
+Priority Hints,Performance,7118061,2026-12
+PHP,Programming languages,6730877,2026-12
+Google Font API,Font scripts,6455099,2026-12
+HSTS,Security,6385723,2026-12
+core-js,JavaScript libraries,5929098,2026-12
+HTTP/3,Miscellaneous,5879997,2026-12
+RSS,Miscellaneous,5029855,2026-12
+MySQL,Databases,4764400,2026-12
+WordPress,Blogs; CMS,4533312,2026-12
+jQuery Migrate,JavaScript libraries,4053167,2026-12
+Google Tag Manager,Tag managers,3844949,2026-12
+Nginx,Reverse proxies; Web servers,3462100,2026-12
+Bootstrap,UI frameworks,3440848,2026-12
+Cloudflare Bot Management,Security,3073447,2026-12
+Cart Functionality,,3009089,2026-12
+jQuery UI,JavaScript libraries,2956071,2026-12
+Swiper,JavaScript libraries,2736539,2026-12
+Font Awesome,Font scripts,2720249,2026-12
+React,JavaScript frameworks,2469144,2026-12
+Facebook Pixel,Analytics,2412645,2026-12
+reCAPTCHA,Security,2271236,2026-12
+Apache HTTP Server,Web servers,2265649,2026-12
+WhatsApp Business Chat,Live chat,2085868,2026-12
+Cloudflare Browser Insights,Analytics; RUM,2017358,2026-12
+Google Workspace,Email; Webmail,1994527,2026-12
+Yoast SEO,SEO; WordPress plugins,1965014,2026-12
+Microsoft 365,Email; Webmail,1924348,2026-12
+Google Ads Conversion Tracking,Analytics,1890214,2026-12
+Google Ads,Advertising,1890213,2026-12
+PWA,Miscellaneous,1856421,2026-12
+Amazon Web Services,PaaS,1835305,2026-12
+cdnjs,CDN,1542578,2026-12
+Elementor,Page builders; WordPress plugins,1528762,2026-12
+jsDelivr,CDN,1493645,2026-12
+Google Maps,Maps,1492110,2026-12
+Tailwind CSS,UI frameworks,1401472,2026-12
+GSAP,JavaScript frameworks,1369365,2026-12
+Contact Form 7,Form builders; WordPress plugins,1314359,2026-12
+Webpack,Miscellaneous,1276832,2026-12
+YouTube,Video players,1227491,2026-12
+Node.js,Programming languages,1178364,2026-12
+Lodash,JavaScript libraries,1155054,2026-12
+GoDaddy,Hosting,1108566,2026-12
+Sentry,Issue trackers,1031410,2026-12
+Modernizr,JavaScript libraries,1017155,2026-12
+Site Kit,Analytics; WordPress plugins,1008660,2026-12
+Slick,JavaScript libraries,998546,2026-12
+Lightbox,JavaScript libraries,976530,2026-12
+Vue.js,JavaScript frameworks,970824,2026-12
+Google Hosted Libraries,CDN,959547,2026-12
+WooCommerce,Ecommerce; WordPress plugins,940126,2026-12
+WordPress Block Editor,Page builders,930143,2026-12
+LazySizes,JavaScript libraries; Performance,923288,2026-12
+Microsoft Clarity,Analytics,883614,2026-12
+LiteSpeed,Web servers,827118,2026-12
+FancyBox,JavaScript libraries,823983,2026-12
+Shopify,CMS; Ecommerce,822306,2026-12
+OWL Carousel,JavaScript libraries,820894,2026-12
+Next.js,JavaScript frameworks; Web frameworks,816373,2026-12
+lit-html,JavaScript libraries,782197,2026-12
+lit-element,JavaScript libraries,754139,2026-12
+Underscore.js,JavaScript libraries,723625,2026-12
+PayPal,Payment processors,718790,2026-12
+Microsoft Advertising,Advertising,718611,2026-12
+Isotope,JavaScript libraries,708205,2026-12
+Google AdSense,Advertising,707271,2026-12
+Popper,Miscellaneous,675631,2026-12
+Moment.js,JavaScript libraries,674146,2026-12
+Litespeed Cache,Caching; WordPress plugins,667810,2026-12
+Hostinger,Hosting,663988,2026-12
+Next.js App Router,JavaScript frameworks; Web servers,636680,2026-12
+Select2,JavaScript libraries,630521,2026-12
+Apple iCloud Mail,Webmail,628202,2026-12
+RankMath SEO,SEO; WordPress plugins,601280,2026-12
+Preact,JavaScript libraries,587034,2026-12
+Microsoft ASP.NET,Web frameworks,582953,2026-12
+jQuery CDN,CDN,556791,2026-12
+Animate.css,UI frameworks,523797,2026-12
+Apple Pay,Payment processors,515518,2026-12
+Facebook Login,Authentication,511932,2026-12
+Unpkg,CDN,495298,2026-12
+Amazon S3,CDN,482033,2026-12
+PhotoSwipe,JavaScript libraries; Photo galleries,480927,2026-12
+Slider Revolution,Photo galleries; Widgets,470944,2026-12
+Really Simple SSL & Security,Security,469238,2026-12
+Amazon CloudFront,CDN,465729,2026-12
+Shop Pay,Payment processors,460083,2026-12
+Hello Elementor,WordPress themes,442789,2026-12
+Typekit,Font scripts,439526,2026-12
+MailChimp,Email; Marketing automation,433841,2026-12
+Yandex.Metrika,Analytics,428197,2026-12
+React Router,JavaScript frameworks,412929,2026-12
+Plesk,Hosting panels,395304,2026-12
+Amazon SES,Email,394922,2026-12
+Java,Programming languages,393069,2026-12
+Vercel,PaaS,389409,2026-12
+WP Rocket,Caching; WordPress plugins,385222,2026-12
+Turbopack,Development,381476,2026-12
+Visa,Payment processors,378900,2026-12
+Mastercard,Payment processors,378552,2026-12
+Wix,Blogs; CMS,377248,2026-12
+Radix UI,UI frameworks,373619,2026-12
+AOS,JavaScript libraries,373229,2026-12
+Sendgrid,Email,365629,2026-12
+HubSpot,Marketing automation,364813,2026-12
+CookieYes,Cookie compliance,361702,2026-12
+Hostinger CDN,CDN,361495,2026-12
+wpBakery,Page builders; WordPress plugins,360722,2026-12
+Google Pay,Payment processors,354107,2026-12
+RequireJS,JavaScript frameworks,347778,2026-12
+All in One SEO,SEO; WordPress plugins,341861,2026-12
+MediaElement.js,Video players,337628,2026-12
+American Express,Payment processors,335702,2026-12
+Mailgun,Email,331832,2026-12
+Windows Server,Operating systems,331443,2026-12
+Flickity,JavaScript libraries,327110,2026-12
+Funding Choices,Cookie compliance,323997,2026-12
+IIS,Web servers,323568,2026-12
+Snowplow Analytics,Analytics; IaaS,323270,2026-12
+Zendesk,Documentation; Issue trackers; Live chat,320956,2026-12
+TypeScript,Programming languages,314936,2026-12
+Ubuntu,Operating systems,314728,2026-12
+Cloudflare Turnstile,Security,306255,2026-12
+Vimeo,Video players,302056,2026-12
+Astra,WordPress themes,299366,2026-12
+Hammer.js,JavaScript libraries,298816,2026-12
+Matomo Analytics,Analytics,298459,2026-12
+Emotion,Development; JavaScript frameworks,285434,2026-12
+Divi,Page builders; WordPress plugins; WordPress themes,283415,2026-12
+Amazon ALB,Load balancers,281151,2026-12
+Twitter Ads,Advertising,280843,2026-12
+Google Publisher Tag,Advertising,280102,2026-12
+Stimulus,JavaScript frameworks,279949,2026-12
+Complianz,A/B Testing; Cookie compliance; WordPress plugins,279873,2026-12
+Gravatar,Miscellaneous,276081,2026-12
+styled-components,Development; JavaScript frameworks,272843,2026-12
+Stripe,Payment processors,269728,2026-12
+TikTok Pixel,Analytics,268065,2026-12
+YUI,JavaScript libraries,267489,2026-12
+Leaflet,Maps,266713,2026-12
+shadcn/ui,UI frameworks,264288,2026-12
+Varnish,Caching,257182,2026-12
+Wix eCommerce,Ecommerce,254553,2026-12
+OpenResty,Web servers,251629,2026-12
+Livefyre,Comment systems,248309,2026-12
+VideoJS,Video players,238784,2026-12
+Google Cloud,IaaS,228472,2026-12
+Hotjar,Analytics,224853,2026-12
+prettyPhoto,JavaScript libraries,222418,2026-12
+IONOS,Hosting,221714,2026-12
+Klaviyo,Marketing automation,219822,2026-12
+Squarespace,CMS,218544,2026-12
+Squarespace Commerce,Ecommerce,218512,2026-12
+Judge.me,Reviews,214179,2026-12
+SiteGround,Hosting; PaaS,213710,2026-12
+Python,Programming languages,211940,2026-12
+ZURB Foundation,UI frameworks,211433,2026-12
+Ruby,Programming languages,211170,2026-12
+Twitter,Widgets,209435,2026-12
+OVHcloud,Hosting; PaaS,208147,2026-12
+WPML,Translation; WordPress plugins,207067,2026-12
+Ruby on Rails,Web frameworks,204150,2026-12
+Linkedin Insight Tag,Analytics,203574,2026-12
+Google Sign-in,Authentication,198191,2026-12
+Babel,Miscellaneous,197082,2026-12
+Angular,JavaScript frameworks,196328,2026-12
+Azure,PaaS,196314,2026-12
+Google Cloud CDN,CDN,194497,2026-12
+Bootstrap Icons,Font scripts,193432,2026-12
+Jetpack,WordPress plugins,193208,2026-12
+Cookiebot,Cookie compliance,190442,2026-12
+Zoho,CRM,190054,2026-12
+SweetAlert2,JavaScript libraries,189479,2026-12
+Svelte,JavaScript frameworks,187866,2026-12
+Alpine.js,JavaScript frameworks,186744,2026-12
+Splide,JavaScript libraries,186328,2026-12
+Chart.js,JavaScript graphics,185850,2026-12
+Prebid,Advertising,183687,2026-12
+Smash Balloon Instagram Feed,WordPress plugins,182293,2026-12
+Gravity Forms,Form builders; WordPress plugins,182054,2026-12
+Trustindex,Reviews,179942,2026-12
+Zone.js,JavaScript frameworks,177035,2026-12
+ID5,Advertising,173153,2026-12
+AMP,JavaScript frameworks,169676,2026-12
+Envoy,Reverse proxies,167560,2026-12
+Adobe Audience Manager,Segmentation,165420,2026-12
+Axios,JavaScript libraries,163683,2026-12
+Nuxt.js,JavaScript frameworks; Static site generator; Web frameworks; Web servers,160855,2026-12
+DataTables,JavaScript libraries,160340,2026-12
+Polylang,Translation; WordPress plugins,159714,2026-12
+MonsterInsights,Analytics; WordPress plugins,159266,2026-12
+Xserver,Hosting,158653,2026-12
+Backbone.js,JavaScript frameworks,158612,2026-12
+WordPress Super Cache,Caching; WordPress plugins,157029,2026-12
+Bunny,CDN,156840,2026-12
+Element UI,UI frameworks,155177,2026-12
+DocuSign,Miscellaneous,154124,2026-12
+Firebase,Databases; Development,151465,2026-12
+Yoast SEO Premium,SEO,151444,2026-12
+Amazon Advertising,Advertising,150521,2026-12
+Datadog,Analytics; RUM,149161,2026-12
+Elementor Header & Footer Builder,WordPress plugins,147820,2026-12
+Laravel,Web frameworks,147000,2026-12
+Salesforce,CRM,146874,2026-12
+Twitter Emoji (Twemoji),Font scripts,146148,2026-12
+anime.js,JavaScript graphics,145661,2026-12
+OneTrust,Cookie compliance,144978,2026-12
+WP Engine,Hosting; PaaS,142808,2026-12
+Criteo,Advertising; Retargeting,140154,2026-12
+Mailjet,Email,139783,2026-12
+Astro,JavaScript frameworks; Static site generator,139770,2026-12
+Sendinblue,Email; Marketing automation,135057,2026-12
+jQuery Mobile,Mobile frameworks,134226,2026-12
+MobX,JavaScript libraries,133649,2026-12
+Mustache,JavaScript frameworks,131685,2026-12
+Akismet,WordPress plugins,130639,2026-12
+The Events Calendar,WordPress plugins,129330,2026-12
+WordPress Multisite,Hosting,128683,2026-12
+Drupal,CMS,128584,2026-12
+Express,Web frameworks; Web servers,127825,2026-12
+New Relic,RUM,127662,2026-12
+W3 Total Cache,Caching; WordPress plugins,126539,2026-12
+AngularJS,JavaScript frameworks,124736,2026-12
+Vite,Miscellaneous,123732,2026-12
+Redux Framework,WordPress plugins,123058,2026-12
+Handlebars,JavaScript frameworks,122992,2026-12
+PixelYourSite,Analytics; WordPress plugins,122385,2026-12
+UIKit,UI frameworks,121296,2026-12
+Autoptimize,Performance; WordPress plugins,120896,2026-12
+OpenGSE,Web servers,120869,2026-12
+Clipboard.js,JavaScript libraries,120704,2026-12
+Blogger,Blogs,119900,2026-12
+Joomla,CMS,119150,2026-12
+particles.js,JavaScript graphics,117400,2026-12
+WPForms,Form builders; WordPress plugins,116759,2026-12
+LottieFiles,Miscellaneous,115156,2026-12
+WordPress Site Editor,Page builders,113277,2026-12
+MUI,UI frameworks,110049,2026-12
+Google Tag Manager for WordPress,WordPress plugins,109310,2026-12
+Klarna Checkout,Buy now pay later; Payment processors,108505,2026-12
+Popup Maker,WordPress plugins,107703,2026-12
+Webflow,CMS; Page builders,107286,2026-12
+Tippy.js,JavaScript libraries,106939,2026-12
+Aruba.it,Hosting; PaaS,105770,2026-12
+WordPress.com,PaaS,105672,2026-12
+Lenis,JavaScript libraries,105512,2026-12
+Netlify,CDN; PaaS,105023,2026-12
+AddToAny,Widgets,103330,2026-12
+toastr,JavaScript frameworks,103223,2026-12
+Redis,Databases,103191,2026-12
+Cloudflare Rocket Loader,Performance,102968,2026-12
+HubSpot Analytics,Analytics,101450,2026-12
+iubenda,Cookie compliance,100447,2026-12
+Redis Object Cache,Caching,99898,2026-12
+Google Call Conversion Tracking,Analytics,97849,2026-12
+Naver Analytics,Analytics,97261,2026-12
+TablePress,WordPress plugins,94083,2026-12
+UserWay,Accessibility,93710,2026-12
+Sakura Internet,Hosting,93347,2026-12
+GeneratePress,WordPress themes,92822,2026-12
+GTranslate,Translation; WordPress plugins,92076,2026-12
+Salesforce Marketing Cloud Account Engagement,Marketing automation,91483,2026-12
+Three.js,JavaScript graphics,91339,2026-12
+Essential Addons for Elementor,WordPress plugins,91297,2026-12
+REG.RU,Hosting,90397,2026-12
+WP Fastest Cache,Performance; WordPress plugins,88294,2026-12
+EWWW Image Optimizer,Performance; WordPress plugins,85224,2026-12
+Plausible,Analytics,84800,2026-12
+Debian,Operating systems,84175,2026-12
+Rubicon Project,Advertising,83868,2026-12
+Vercel Analytics,Analytics,83699,2026-12
+WP-Optimize,Performance; WordPress plugins,83660,2026-12
+WooCommerce PayPal Payments,WordPress plugins,83261,2026-12
+Ionicons,Font scripts,82424,2026-12
+Draftpress HFCM,WordPress plugins,82073,2026-12
+Kakao,Miscellaneous,81918,2026-12
+OpenSSL,Web server extensions,79696,2026-12
+Bunny Fonts,Font scripts,79546,2026-12
+Fastly,CDN,79332,2026-12
+Duda,CMS; Page builders,79060,2026-12
+AppNexus,Advertising,78887,2026-12
+Plyr,Video players,78801,2026-12
+Trustpilot,Reviews,78334,2026-12
+Tawk.to,Live chat,77978,2026-12
+TanStack Start,JavaScript frameworks; Web frameworks,77424,2026-12
+Kadence WP Blocks,WordPress plugins,77325,2026-12
+Strato,Hosting; PaaS,77119,2026-12
+33Across,Advertising,76954,2026-12
+MailChimp for WordPress,Marketing automation; WordPress plugins,76916,2026-12
+Day.js,JavaScript libraries,76860,2026-12
+Ionic,Web frameworks,76688,2026-12
+DDoS-Guard,Security,76422,2026-12
+Didomi,Cookie compliance,76284,2026-12
+OpenX,Advertising,75573,2026-12
+Tilda,CMS,75389,2026-12
+Hostgator,Hosting,74743,2026-12
+Bluehost,Hosting,73499,2026-12
+FullCalendar,Widgets,72257,2026-12
+PrestaShop,CMS; Ecommerce,72121,2026-12
+Quantcast Measure,Analytics,72090,2026-12
+Dropzone,JavaScript libraries,70800,2026-12
+PubMatic,Advertising,70684,2026-12
+Smart Slider 3,WordPress plugins,70036,2026-12
+MetaSlider,WordPress plugins,69388,2026-12
+ShareThis,Widgets,69145,2026-12
+Pinterest Conversion Tag,Analytics,69027,2026-12
+libphonenumber,JavaScript libraries,68932,2026-12
+Usercentrics,Cookie compliance,67980,2026-12
+WP-PageNavi,WordPress plugins,66816,2026-12
+Elfsight,Widgets,66383,2026-12
+Calendly,Appointment scheduling,66380,2026-12
+Kadence WP Kadence,WordPress themes,65739,2026-12
+PDF.js,Miscellaneous,65329,2026-12
+crypto-js,JavaScript libraries,64572,2026-12
+WPMU DEV Smush,WordPress plugins,64423,2026-12
+FlexSlider,Widgets,63954,2026-12
+ALL-INKL,Hosting,63901,2026-12
+CodeIgniter,Web frameworks,63675,2026-12
+1C-Bitrix,CMS; Ecommerce,63534,2026-12
+DreamWeaver,Editors,63456,2026-12
+Moove GDPR Consent,Cookie compliance; WordPress plugins,63381,2026-12
+hCaptcha,Security,62491,2026-12
+Cookie Notice,Cookie compliance; WordPress plugins,61882,2026-12
+Fluent Forms,Form builders; WordPress plugins,61296,2026-12
+Umami,Analytics,60847,2026-12
+Prism,Miscellaneous,60699,2026-12
+Cookie Script,Cookie compliance,60621,2026-12
+Alibaba Cloud CDN,CDN,60179,2026-12
+SweetAlert,JavaScript libraries,59575,2026-12
+AddToAny Share Buttons,WordPress plugins,59300,2026-12
+TYPO3 CMS,CMS,59200,2026-12
+Borlabs Cookie,Cookie compliance; WordPress plugins,58461,2026-12
+GraphQL,Programming languages,58028,2026-12
+Osano,Cookie compliance,56906,2026-12
+comScore,Analytics,55189,2026-12
+Highlight.js,JavaScript libraries,54892,2026-12
+Beaver Builder,Page builders; WordPress plugins,54281,2026-12
+Material Design Lite,UI frameworks,53948,2026-12
+UNIX,Operating systems,53761,2026-12
+OceanWP,WordPress themes,53321,2026-12
+AddThis,Widgets,52869,2026-12
+web-vitals,JavaScript libraries; RUM,52769,2026-12
+JSS,Development; JavaScript frameworks,52619,2026-12
+Cloudinary,CDN; Digital asset management,52610,2026-12
+Froala Editor,Rich text editors,52463,2026-12
+Base UI,UI frameworks,52062,2026-12
+Google Cloud Trace,Performance,51488,2026-12
+GitHub Pages,PaaS,51258,2026-12
+Endurance Page Cache,Caching; WordPress plugins,51178,2026-12
+Loadable-Components,JavaScript libraries,51106,2026-12
+FingerprintJS,Browser fingerprinting; JavaScript libraries,50627,2026-12
+jQuery-pjax,Mobile frameworks,50100,2026-12
+Kinsta,Hosting; PaaS,50068,2026-12
+Adobe Experience Platform Launch,Tag managers,50022,2026-12
+OneSignal,A/B Testing; Marketing automation,49977,2026-12
+SWFObject,Miscellaneous,49926,2026-12
+Premio Chaty,WordPress plugins,49747,2026-12
+PostHog,Analytics,49536,2026-12
+Crazy Egg,Analytics,49224,2026-12
+Ultimate Addons for Elementor,WordPress plugins,49167,2026-12
+SoundManager,JavaScript libraries,48489,2026-12
+Azure Front Door,Load balancers,48336,2026-12
+Taboola,Advertising,47765,2026-12
+TinyMCE,Rich text editors,47080,2026-12
+AccessiBe,Accessibility,46972,2026-12
+Weebly,CMS,46910,2026-12
+One.com,Hosting,46863,2026-12
+Adobe Analytics,Analytics,46596,2026-12
+Selectize,JavaScript libraries,46079,2026-12
+Lozad.js,JavaScript libraries; Performance,45490,2026-12
+Blocksy,WordPress themes,45337,2026-12
+Django,Web frameworks,45123,2026-12
+Akamai,CDN,44645,2026-12
+Apollo,JavaScript libraries,44318,2026-12
+theTradeDesk,Advertising,44170,2026-12
+Htmx,JavaScript libraries,44150,2026-12
+Atlassian Statuspage,Issue trackers; PaaS,43967,2026-12
+Adobe Experience Platform Identity Service,Customer data platform,43251,2026-12
+MailChimp for WooCommerce,WordPress plugins,42924,2026-12
+ScrollMagic,JavaScript libraries,42903,2026-12
+Closure Library,JavaScript libraries,42879,2026-12
+Contentsquare,A/B Testing; Analytics,42414,2026-12
+Weglot,Translation,42092,2026-12
+Quill,Rich text editors,41942,2026-12
+PushOwl,Marketing automation,41672,2026-12
+Reddit Ads,Advertising,41570,2026-12
+Formidable Form,Form builders; Surveys; WordPress plugins,41549,2026-12
+JivoChat,Live chat,41049,2026-12
+LiveIntent,Advertising; Email,40925,2026-12
+Google Analytics Enhanced eCommerce,Analytics,40905,2026-12
+WordAds,Advertising,40861,2026-12
+HubSpot Chat,Live chat,40441,2026-12
+Facebook Chat Plugin,Live chat,40374,2026-12
+Ant Design,UI frameworks,40071,2026-12
+Livewire,Miscellaneous; Web frameworks,39660,2026-12
+Magento,CMS; Ecommerce,39400,2026-12
+MathJax,JavaScript graphics,39393,2026-12
+MailerLite,Marketing automation,39250,2026-12
+VK Pixel,Analytics,38946,2026-12
+CallRail,Analytics,37920,2026-12
+Moshimo,Affiliate programs,37888,2026-12
+MooTools,JavaScript frameworks,37816,2026-12
+Segment,Customer data platform,37689,2026-12
+Performance Lab,Performance; WordPress plugins,37522,2026-12
+Google Analytics for WooCommerce,Analytics; WordPress plugins,37503,2026-12
+Omnisend,Email; Marketing automation,37239,2026-12
+Tapad,Advertising,37137,2026-12
+MariaDB,Databases,36878,2026-12
+Liveinternet,Analytics,36866,2026-12
+Cloudways,PaaS,36831,2026-12
+Prototype,JavaScript frameworks,36706,2026-12
+HighLevel,CRM; Marketing automation,36655,2026-12
+Vercel Speed Insights,Analytics,36626,2026-12
+Inertia.js,JavaScript frameworks,36615,2026-12
+ADFOX,Advertising,36389,2026-12
+scrollreveal,JavaScript libraries,36219,2026-12
+DreamHost,Hosting,36196,2026-12
+Mixpanel,Analytics,36165,2026-12
+Knockout.js,JavaScript frameworks,36054,2026-12
+Genesis theme,WordPress themes,35959,2026-12
+Glide.js,JavaScript libraries,35947,2026-12
+Amazon Pay,Payment processors,35734,2026-12
+AudioEye,Accessibility,35444,2026-12
+Amazon Associates,Affiliate programs,35373,2026-12
+Jimdo,CMS,35301,2026-12
+HubSpot WordPress plugin,WordPress plugins,35125,2026-12
+Spectra,WordPress plugins,34819,2026-12
+Rich Plugins Reviews,Reviews; WordPress plugins,34344,2026-12
+Tiny Slider,JavaScript libraries,34328,2026-12
+Turbo,Performance,34322,2026-12
+Linkedin Ads,Advertising,34177,2026-12
+Intercom,CRM; Live chat,34078,2026-12
+Socket.io,JavaScript frameworks,34026,2026-12
+Vuetify,UI frameworks,33861,2026-12
+BugSnag,Analytics; Issue trackers,33719,2026-12
+Marionette.js,JavaScript frameworks,33681,2026-12
+DigitalOcean Spaces,CDN; IaaS,33638,2026-12
+Azure Edge Network,Miscellaneous,33562,2026-12
+SiteOrigin Page Builder,Page builders; WordPress plugins,33176,2026-12
+Ahrefs,Analytics; SEO,32831,2026-12
+CKEditor,Rich text editors,32818,2026-12
+Baidu Analytics (百度统计),Analytics,32705,2026-12
+Headless UI,UI frameworks,32302,2026-12
+Imperva,CDN; Security,32270,2026-12
+TripleLift,Advertising,31874,2026-12
+Drupal Multisite,Hosting,31677,2026-12
+WooCommerce Multilingual,Translation; WordPress plugins,31659,2026-12
+GeneratePress GP Premium,WordPress plugins,31577,2026-12
+Gutenberg,WordPress plugins,31296,2026-12
+Howler.js,JavaScript libraries,31282,2026-12
+Loox,Reviews,31174,2026-12
+OpenCart,CMS; Ecommerce,31080,2026-12
+Pojo.me,Accessibility,30985,2026-12
+Sucuri,CDN; Security,30908,2026-12
+Mapbox GL JS,Maps,30876,2026-12
+Matomo Tag Manager,Tag managers,30715,2026-12
+SWC,Miscellaneous,29913,2026-12
+parcel,Miscellaneous,29913,2026-12
+LiveChat,Live chat,29854,2026-12
+Infomaniak,Hosting,29645,2026-12
+Microsoft Ajax Content Delivery Network,CDN,29400,2026-12
+Ivory Search,WordPress plugins,29302,2026-12
+Modern Image Formats,Performance; WordPress plugins,29114,2026-12
+Google PageSpeed,Caching; Performance; Web server extensions,29113,2026-12
+NextAuth.js,Authentication,28816,2026-12
+Venmo,Payment processors,28737,2026-12
+Twitter typeahead.js,JavaScript libraries,28706,2026-12
+Boomerang,JavaScript libraries; RUM,28680,2026-12
+Yii,Web frameworks,28658,2026-12
+Yahoo Advertising,Advertising; Retargeting,28635,2026-12
+D3,JavaScript graphics,28404,2026-12
+Marked,JavaScript libraries,28175,2026-12
+Statcounter,Analytics,28174,2026-12
+Zoho Mail,Email,28132,2026-12
+Klaviyo Forms,Form builders,27979,2026-12
+StackPath,CDN,27906,2026-12
+ActiveCampaign,Email; Marketing automation,27801,2026-12
+Master Slider,Photo galleries,27687,2026-12
+Helix Ultimate,Web frameworks,27685,2026-12
+SparkPost,Email,27683,2026-12
+MediaWiki,Wikis,27629,2026-12
+Optimizely,A/B Testing; Personalisation,27416,2026-12
+Blocksy Companion,WordPress plugins,27348,2026-12
+Tiendanube,Ecommerce,27213,2026-12
+EmbedPlus,WordPress plugins,26904,2026-12
+Algolia,Search engines,26899,2026-12
+WooCommerce Stripe Payment Gateway,WordPress plugins,26836,2026-12
+GoDaddy CoBlocks,WordPress plugins,26643,2026-12
+GoAffPro,Affiliate programs,26567,2026-12
+Patreon,Payment processors; Widgets,26502,2026-12
+Imgix,CDN; Digital asset management,26142,2026-12
+Responsive Lightbox & Gallery,Photo galleries; WordPress plugins,26107,2026-12
+Adobe Client Data Layer,JavaScript frameworks,26030,2026-12
+Choices,JavaScript libraries,25987,2026-12
+Tidio,Live chat,25912,2026-12
+Axeptio,Cookie compliance,25525,2026-12
+RxJS,JavaScript frameworks,25376,2026-12
+Akamai mPulse,RUM,25279,2026-12
+Framer Sites,CMS; Page builders,25208,2026-12
+ThemeIsle Menu Icons,WordPress plugins,25142,2026-12
+Cafe24,Ecommerce,24974,2026-12
+Smile,Loyalty & rewards,24942,2026-12
+Kendo UI,UI frameworks,24517,2026-12
+DoubleClick Campaign Manager (DCM),Advertising,24495,2026-12
+PostgreSQL,Databases,24356,2026-12
+Less,Miscellaneous,24302,2026-12
+VWO,A/B Testing; Analytics,24190,2026-12
+Raphael,JavaScript graphics,24054,2026-12
+HubSpot CMS Hub,CMS,24005,2026-12
+Perfmatters,Performance; WordPress plugins,23983,2026-12
+Smile App,Shopify apps,23697,2026-12
+Tistory,Blogs; CMS,23687,2026-12
+Adobe Experience Manager,CMS,23677,2026-12
+Ninja Forms,Form builders; WordPress plugins,23614,2026-12
+Ahoy,Analytics,23566,2026-12
+CentOS,Operating systems,23548,2026-12
+The SEO Framework,SEO; WordPress plugins,23539,2026-12
+Odoo,CMS,23179,2026-12
+Disqus,Comment systems,23111,2026-12
+POWR,Widgets,23006,2026-12
+Proton Mail,Webmail,22967,2026-12
+DoubleClick for Publishers (DFP),Advertising,22919,2026-12
+Azure Monitor,Analytics; Performance,22886,2026-12
+Constant Contact,Email; Marketing automation,22844,2026-12
+Substack,Blogs,22818,2026-12
+AdRoll,Advertising; Retargeting,22740,2026-12
+Yotpo Reviews,Reviews,22690,2026-12
+Sanity,CMS,22521,2026-12
+Photo Gallery,Photo galleries; WordPress plugins,22465,2026-12
+Nuvemshop,Ecommerce,22383,2026-12
+Simpli.fi,Advertising,22238,2026-12
+Dropbox,Digital asset management,22145,2026-12
+Apple Sign-in,Authentication,22108,2026-12
+Akamai Bot Manager,Security,21943,2026-12
+PubSubJS,JavaScript libraries,21933,2026-12
+Pantheon,PaaS,21808,2026-12
+Caddy,Web servers,21679,2026-12
+Moodle,LMS,21570,2026-12
+Bricks,Page builders; WordPress themes,21514,2026-12
+Square Online,Ecommerce,21389,2026-12
+ApexCharts.js,JavaScript graphics,21318,2026-12
+Sift,Analytics; Security,21214,2026-12
+AdRoll CMP System,Cookie compliance,21209,2026-12
+Bitrix24,CRM,21038,2026-12
+Amplitude,Analytics,20730,2026-12
+Twitch Player,Video players,20638,2026-12
+Breadcrumb NavXT,WordPress plugins,20611,2026-12
+RD Station,Marketing automation,20554,2026-12
+Wistia,Video players,20537,2026-12
+metisMenu,JavaScript libraries,20493,2026-12
+Hetzner,Hosting; PaaS,20492,2026-12
+Klaro,Cookie compliance,20492,2026-12
+SvelteKit,UI frameworks,20477,2026-12
+ClickCease,Security,20440,2026-12
+Forter,Security,20201,2026-12
+Apache Tomcat,Web servers,20178,2026-12
+Download Monitor,WordPress plugins,19988,2026-12
+Pendo,Analytics; User onboarding,19940,2026-12
+Leadfeeder,Analytics,19935,2026-12
+Jetpack Boost,WordPress plugins,19880,2026-12
+Google Optimize,A/B Testing,19723,2026-12
+Cookie Information,Cookie compliance,19605,2026-12
+Highcharts,JavaScript graphics,19337,2026-12
+ExactMetrics,Analytics; WordPress plugins,19327,2026-12
+Oxygen,Page builders; WordPress plugins,19258,2026-12
+Translate WordPress,Translation; WordPress plugins,19185,2026-12
+Cloudflare Zaraz,Performance,19159,2026-12
+LazySizes unveilhooks plugin,JavaScript libraries; Performance,19108,2026-12
+Lightning,WordPress themes,19008,2026-12
+Flywheel,Hosting; PaaS,18983,2026-12
+SiteOrigin Widgets Bundle,WordPress plugins,18957,2026-12
+Nette Framework,Web frameworks,18942,2026-12
+ProfilePress,WordPress plugins,18898,2026-12
+CivicTheme,UI frameworks,18632,2026-12
+Twenty Seventeen,WordPress themes,18601,2026-12
+AWIN,Affiliate programs,18490,2026-12
+Phusion Passenger,Web servers,18431,2026-12
+Backdrop,CMS,18376,2026-12
+Neve,WordPress themes,18336,2026-12
+Spotify Widgets,Widgets,18242,2026-12
+Shortcodes Ultimate,WordPress plugins,18171,2026-12
+VentraIP,Hosting,18081,2026-12
+Trusted Shops,Reviews,17901,2026-12
+Recent Posts Widget With Thumbnails,WordPress plugins,17833,2026-12
+ValueCommerce,Affiliate programs,17747,2026-12
+HubSpot Cookie Policy Banner,Cookie compliance,17742,2026-12
+Open Journal Systems,DMS,17693,2026-12
+Symfony,Web frameworks,17591,2026-12
+Rudderstack,Customer data platform,17295,2026-12
+SVG Support,WordPress plugins,17290,2026-12
+Kestrel,Web servers,17268,2026-12
+BigCommerce,Ecommerce,17226,2026-12
+Hatena Blog,Blogs; CMS,17198,2026-12
+Microsoft Word,Editors,16994,2026-12
+NitroPack,Caching; Performance,16983,2026-12
+Crisp Live Chat,Live chat,16686,2026-12
+Wunderkind,Marketing automation,16684,2026-12
+Integral Ad Science,Advertising,16475,2026-12
+Zepto,JavaScript libraries,16407,2026-12
+Mapbox.js,Maps,16317,2026-12
+Tengine,Web servers,16014,2026-12
+Craft CMS,CMS,15925,2026-12
+Snap.svg,JavaScript libraries,15894,2026-12
+Google Code Prettify,Miscellaneous,15782,2026-12
+Browser-Update.org,JavaScript libraries; Widgets,15563,2026-12
+AlertifyJS,JavaScript frameworks,15486,2026-12
+Amazon Webstore,Ecommerce,15486,2026-12
+Smart Ad Server,Advertising,15477,2026-12
+FreakOut,Advertising,15380,2026-12
+Chakra UI,UI frameworks,15356,2026-12
+MapLibre GL JS,Maps,15355,2026-12
+Genesis blocks,WordPress plugins,15246,2026-12
+wp.cloud,Hosting; PaaS,15208,2026-12
+Lucky Orange,Analytics,15124,2026-12
+Smartsupp,Live chat,15089,2026-12
+Siteimprove,Analytics,14961,2026-12
+Speculative Loading,Performance; WordPress plugins,14942,2026-12
+GetButton,Live chat; Widgets,14928,2026-12
+Microsoft Application Insights,RUM,14860,2026-12
+Linkedin Sign-in,Authentication,14797,2026-12
+UltimatelySocial,WordPress plugins,14793,2026-12
+Tealium,Customer data platform; Tag managers,14769,2026-12
+List.js,JavaScript libraries,14759,2026-12
+Razorpay,Payment processors,14740,2026-12
+Confiant,Security,14693,2026-12
+DataDome,Security,14390,2026-12
+Mouse Flow,Analytics,14386,2026-12
+Webflow Ecommerce,Ecommerce,14297,2026-12
+Detectify,Security,14181,2026-12
+Gauges,Analytics,14138,2026-12
+Sensors Data,Analytics,14089,2026-12
+Twenty Twenty-One,WordPress themes,14061,2026-12
+Shopware,Ecommerce,14057,2026-12
+A8.net,Affiliate programs,13810,2026-12
+Adjust,Analytics,13790,2026-12
+Contao,CMS,13773,2026-12
+Elasticsearch,Search engines,13751,2026-12
+Twenty Twenty,WordPress themes,13736,2026-12
+Mittwald,Hosting,13681,2026-12
+Skolengo,CMS; LMS,13669,2026-12
+Stackable,WordPress plugins,13631,2026-12
+a3 Lazy Load,Performance; WordPress plugins,13613,2026-12
+CookieFirst,Cookie compliance,13582,2026-12
+DoubleClick Ad Exchange (AdX),Advertising,13553,2026-12
+JW Player,Video players,13548,2026-12
+Mailmunch,Email; Marketing automation,13516,2026-12
+Gatsby,JavaScript frameworks; Static site generator,13402,2026-12
+Secomapp,Shopify apps,13382,2026-12
+Contentful,CMS,13336,2026-12
+Hugo,Static site generator,13332,2026-12
+SpotHopper,Email; Marketing automation; Page builders,13274,2026-12
+MGID,Advertising,13232,2026-12
+CodeMirror,Editors,13224,2026-12
+Buttonizer,Widgets,13201,2026-12
+Hostpoint,Hosting,13188,2026-12
+Image Placeholders,Performance; WordPress plugins,13177,2026-12
+RackCache,Caching,13085,2026-12
+Ko-fi,Fundraising & donations; Widgets,13068,2026-12
+Acquia Cloud Platform,PaaS,13013,2026-12
+Conversant Consent Tool,Cookie compliance,12999,2026-12
+Klaviyo Customer Hub,Miscellaneous,12937,2026-12
+Outbrain,Advertising; Widgets,12931,2026-12
+NextGEN Gallery,Photo galleries; WordPress plugins,12911,2026-12
+WooCommerce Subscriptions,WordPress plugins,12885,2026-12
+Koko Analytics,Analytics; WordPress plugins,12881,2026-12
+Google Web Server,Web servers,12777,2026-12
+Turbolinks,Performance,12719,2026-12
+Smartlook,Analytics,12648,2026-12
+Optimization Detective,Performance; WordPress plugins,12608,2026-12
+MyWebsite,Page builders,12548,2026-12
+Dynatrace,Analytics,12545,2026-12
+jQuery Modal,JavaScript libraries,12464,2026-12
+Fathom,Analytics,12433,2026-12
+Glyphicons,Font scripts,12426,2026-12
+math.js,JavaScript libraries,12211,2026-12
+Infolinks,Advertising,12197,2026-12
+Roistat,A/B Testing; Analytics,12078,2026-12
+ResponsiveVoice,Miscellaneous,12030,2026-12
+Google Charts,JavaScript graphics,12022,2026-12
+Privy,Email; Marketing automation,12011,2026-12
+Glider.js,JavaScript libraries,11926,2026-12
+jPlayer,JavaScript libraries; Video players,11918,2026-12
+Salla,Ecommerce,11862,2026-12
+ImageKit,CDN; Digital asset management,11860,2026-12
+Gorgias,Live chat,11776,2026-12
+FullStory,Analytics,11718,2026-12
+Doofinder,Search engines,11668,2026-12
+Super Page Cache,Caching; WordPress plugins,11663,2026-12
+script.aculo.us,JavaScript libraries,11633,2026-12
+Tripadviser.Widget,Widgets,11620,2026-12
+Instant.Page,JavaScript libraries; Performance,11587,2026-12
+Application Request Routing,Load balancers,11568,2026-12
+lite-youtube-embed,JavaScript libraries,11555,2026-12
+Channel.io,CRM; Live chat,11543,2026-12
+Braintree,Payment processors,11530,2026-12
+Tray,Ecommerce,11506,2026-12
+Keen-Slider,JavaScript libraries,11505,2026-12
+Imagely NextGEN Gallery,Photo galleries; WordPress plugins,11468,2026-12
+decimal.js,JavaScript libraries,11464,2026-12
+Vitals,Marketing automation; Shopify apps,11431,2026-12
+Breakdance,Page builders,11430,2026-12
+Awesomplete,Search engines,11382,2026-12
+Mediavine,Advertising,11377,2026-12
+Pandectes,Cookie compliance; Shopify apps,11278,2026-12
+Seal Subscriptions,Shopify apps,11269,2026-12
+GiveWP,Fundraising & donations; WordPress plugins,11258,2026-12
+Clerk,Authentication,11231,2026-12
+Shopline,Ecommerce,11225,2026-12
+Qualtrics,Surveys,11213,2026-12
+Amazon ELB,Load balancers,11170,2026-12
+OptinMonster,Marketing automation,11099,2026-12
+Swym Wishlist Plus,Shopify apps,11038,2026-12
+Fresco,JavaScript libraries,11027,2026-12
+authorize.net,Payment processors,10994,2026-12
+Issuu,Miscellaneous; Widgets,10898,2026-12
+Leadinfo,Analytics,10783,2026-12
+Alibaba Cloud Object Storage Service,IaaS,10776,2026-12
+WebNode,CMS; Page builders,10759,2026-12
+ReCaptcha v2 for Contact Form 7,WordPress plugins,10623,2026-12
+UnoCSS,UI frameworks,10568,2026-12
+Lovable,CMS,10549,2026-12
+Adform,Advertising,10512,2026-12
+Clicky,Analytics,10450,2026-12
+Piwik PRO Core,Analytics,10429,2026-12
+Themify Builder,Page builders; WordPress plugins,10407,2026-12
+Privy App,Shopify apps,10389,2026-12
+Recharge,Payment processors,10323,2026-12
+Ecwid,Ecommerce,10317,2026-12
+Dynatrace RUM,RUM,10308,2026-12
+Intersection Observer,JavaScript libraries; Performance,10281,2026-12
+Embed Optimizer,Performance; WordPress plugins,10180,2026-12
+Podium,Live chat; Widgets,10161,2026-12
+Dart,Programming languages,10136,2026-12
+Enhanced Responsive Images,Performance; WordPress plugins,10131,2026-12
+CallTrackingMetrics,Analytics,10090,2026-12
+MyWebsite Creator,Page builders,10026,2026-12
+CakePHP,Web frameworks,10013,2026-12
+Stamped,Reviews,9969,2026-12
+Slim SEO,WordPress plugins,9958,2026-12
+Zoho PageSense,A/B Testing; Personalisation,9938,2026-12
+Wagtail,CMS,9865,2026-12
+Vuex,JavaScript libraries,9865,2026-12
+PerimeterX,Security,9808,2026-12
+LearnDash,LMS; WordPress plugins,9772,2026-12
+OptiMonk,Cart abandonment; Retargeting,9750,2026-12
+Flutter,UI frameworks,9711,2026-12
+DNN,CMS,9706,2026-12
+Perl,Programming languages,9705,2026-12
+Elastic APM,Analytics; Issue trackers; RUM,9676,2026-12
+Gnuboard,CMS,9656,2026-12
+Pinterest,Widgets,9588,2026-12
+Kwai pixel,Analytics,9539,2026-12
+Ember.js,JavaScript frameworks,9508,2026-12
+EasyGift,Shopify apps,9473,2026-12
+JouwWeb,CMS; Page builders,9404,2026-12
+Uploadcare,CDN,9372,2026-12
+Chatwoot,Live chat,9370,2026-12
+Monaco Editor,Rich text editors,9310,2026-12
+gunicorn,Web servers,9307,2026-12
+Sirdata,Cookie compliance; Customer data platform; Segmentation,9277,2026-12
+Tally,Surveys,9193,2026-12
+Render,PaaS,9114,2026-12
+Image Prioritizer,Performance; WordPress plugins,9095,2026-12
+Printful,Personalisation,9092,2026-12
+ShopPad Infinite Options,Shopify apps,9069,2026-12
+Wink,JavaScript frameworks; Mobile frameworks,9022,2026-12
+ColorMeShop,Ecommerce,9017,2026-12
+Zendesk Chat,Live chat,9014,2026-12
+Automizely,Marketing automation,8949,2026-12
+AlmaLinux,Operating systems,8891,2026-12
+Pure CSS,UI frameworks,8883,2026-12
+SnapWidget,Widgets,8835,2026-12
+STUDIO,Page builders,8830,2026-12
+Locksmith,Shopify apps,8804,2026-12
+DataLife Engine,CMS,8793,2026-12
+WP Google Map Plugin,Maps; WordPress plugins,8776,2026-12
+Adobe Target,A/B Testing; Personalisation,8758,2026-12
+Braze,Analytics; Marketing automation,8724,2026-12
+WP Job Openings,Recruitment & staffing; WordPress plugins,8709,2026-12
+SoundCloud,Widgets,8599,2026-12
+Convert,A/B Testing,8570,2026-12
+Rebuy,Personalisation; Shopify apps,8550,2026-12
+Shogun Page Builder,Page builders,8547,2026-12
+Okta,Authentication,8502,2026-12
+Liferay,CMS,8489,2026-12
+Google Cloud Storage,Miscellaneous,8413,2026-12
+Colibri WP,Page builders; WordPress themes,8397,2026-12
+Ace,Rich text editors,8375,2026-12
+EventOn,Appointment scheduling; WordPress plugins,8358,2026-12
+Quasar,JavaScript frameworks,8349,2026-12
+Mautic,Marketing automation,8332,2026-12
+AlloyUI,JavaScript frameworks,8306,2026-12
+Quicklink,JavaScript libraries; Performance,8305,2026-12
+HashThemes Total,WordPress themes,8281,2026-12
+W3.CSS,UI frameworks,8184,2026-12
+Cookie Information plugin,Cookie compliance; WordPress plugins,8178,2026-12
+Angular Material,UI frameworks,8151,2026-12
+SEOmatic,SEO,8145,2026-12
+Adobe Flash,Programming languages,8142,2026-12
+Performant Translations,Performance; WordPress plugins,8102,2026-12
+Google Web Toolkit,Web frameworks,8033,2026-12
+Kajabi,Ecommerce,8019,2026-12
+FlyingPress,Performance; WordPress plugins,7974,2026-12
+Burst,Analytics,7939,2026-12
+Redux,JavaScript frameworks,7923,2026-12
+Teads,Advertising,7917,2026-12
+React Redux,JavaScript frameworks,7901,2026-12
+amCharts,JavaScript graphics,7845,2026-12
+SuperPWA,WordPress plugins,7839,2026-12
+Twenty Sixteen,WordPress themes,7816,2026-12
+Semantic UI,UI frameworks,7808,2026-12
+Zotabox,Marketing automation,7805,2026-12
+Okendo,Reviews; Shopify apps,7775,2026-12
+Gemius,Analytics,7745,2026-12
+Moment Timezone,JavaScript libraries,7732,2026-12
+MyWebsite Now,Page builders,7677,2026-12
+MODX,CMS,7674,2026-12
+FareHarbor,Appointment scheduling; Widgets,7662,2026-12
+MDBootstrap,UI frameworks,7617,2026-12
+Loja Integrada,Ecommerce,7608,2026-12
+October CMS,CMS,7603,2026-12
+KaTeX,JavaScript graphics,7573,2026-12
+Flowplayer,Video players,7553,2026-12
+Layui,UI frameworks,7541,2026-12
+Acquia Cloud Site Factory,Hosting,7517,2026-12
+Bold Commerce,Personalisation,7515,2026-12
+Marketo,Marketing automation,7458,2026-12
+Platform.sh,PaaS,7454,2026-12
+Otter Blocks,WordPress plugins,7419,2026-12
+GloriaFood,Reservations & delivery,7406,2026-12
+Instafeed,Shopify apps,7403,2026-12
+AdOpt,Cookie compliance,7388,2026-12
+Dojo,JavaScript libraries,7360,2026-12
+Heap,Analytics,7356,2026-12
+Red Hat,Operating systems,7321,2026-12
+Laravel Echo,JavaScript libraries,7320,2026-12
+Apache APISIX,Web servers,7318,2026-12
+AB Tasty,A/B Testing,7291,2026-12
+Prefix-Free,Miscellaneous,7273,2026-12
+Partytown,Performance,7248,2026-12
+Salesforce Desk,CRM,7248,2026-12
+XRegExp,JavaScript libraries,7246,2026-12
+Remix,Web frameworks; Web servers,7239,2026-12
+SkyVerge,Payment processors,7231,2026-12
+LaunchDarkly,Feature management,7192,2026-12
+MongoDB,Databases,7173,2026-12
+OpenStreetMap,Maps,7169,2026-12
+CIVIC,Cookie compliance,7153,2026-12
+Nagich,Accessibility,7146,2026-12
+Affirm,Buy now pay later; Payment processors,7125,2026-12
+Ezoic,Advertising; Analytics,7112,2026-12
+GoCache,CDN,7106,2026-12
+Creativ.eMail,Email; WordPress plugins,7027,2026-12
+PageFly,Page builders,7022,2026-12
+AdRiver,Advertising,7004,2026-12
+TrustArc,Cookie compliance,7003,2026-12
+FoodBooking,Reservations & delivery,6994,2026-12
+Sovrn//Commerce,Affiliate programs,6993,2026-12
+ReadSpeaker,Widgets,6962,2026-12
+fullPage.js,JavaScript libraries,6944,2026-12
+Attentive,Personalisation,6943,2026-12
+Thrive Architect,Page builders; WordPress plugins,6917,2026-12
+ThemeGrill ColorMag,WordPress themes,6878,2026-12
+Searchanise,Search engines,6840,2026-12
+AdThrive,Advertising,6825,2026-12
+aThemes Sydney,WordPress themes,6745,2026-12
+ColorMag,WordPress themes,6740,2026-12
+FooPlugins FooGallery,Photo galleries; WordPress plugins,6727,2026-12
+AMP for WordPress,WordPress plugins,6717,2026-12
+Materialize CSS,UI frameworks,6706,2026-12
+Reveal.js,JavaScript frameworks,6590,2026-12
+OpenLayers,Maps,6561,2026-12
+Sitecore,CMS,6553,2026-12
+Treasure Data,Customer data platform,6553,2026-12
+Acuity Scheduling,Appointment scheduling,6537,2026-12
+CFML,Programming languages,6532,2026-12
+Cufon,Font scripts,6525,2026-12
+MinMaxify,Shopify apps,6501,2026-12
+DTScout,Advertising,6488,2026-12
+Bookly,Appointment scheduling; WordPress plugins,6440,2026-12
+Adobe ColdFusion,Web frameworks,6427,2026-12
+FrontPage,Editors,6407,2026-12
+Master Slider Plugin,WordPress plugins,6406,2026-12
+TVSquared,Advertising,6364,2026-12
+Typeform,Surveys,6287,2026-12
+MakeShop,Ecommerce,6286,2026-12
+WP Featherlight,WordPress plugins,6279,2026-12
+Storyblok,CMS,6246,2026-12
+HeadJS,JavaScript libraries,6193,2026-12
+XenForo,Message boards,6178,2026-12
+Concrete CMS,CMS,6159,2026-12
+Snap Pixel,Advertising,6155,2026-12
+phpBB,Message boards,6114,2026-12
+Hyva Themes,Ecommerce; Ecommerce frontends,6095,2026-12
+Avada SEO,SEO; Shopify apps,6082,2026-12
+ClientJS,Browser fingerprinting; JavaScript libraries,6057,2026-12
+Visual Portfolio,WordPress plugins,6051,2026-12
+ExtJS,JavaScript frameworks,5994,2026-12
+SpriteSpin,JavaScript libraries,5973,2026-12
+ThimPress LearnPress,LMS; WordPress plugins,5951,2026-12
+Admiral,Miscellaneous,5950,2026-12
+Adobe Dynamic Media Classic,Digital asset management,5906,2026-12
+Umbraco,CMS,5895,2026-12
+Automatic.css,UI frameworks; WordPress plugins,5888,2026-12
+Ketch,Cookie compliance,5858,2026-12
+Quora Pixel,Analytics,5846,2026-12
+Hestia,WordPress themes,5834,2026-12
+Etracker,A/B Testing; Analytics,5821,2026-12
+Booster Page Speed Optimizer,Performance; Shopify apps,5820,2026-12
+Trix,Rich text editors,5785,2026-12
+51.LA,Analytics,5780,2026-12
+Twenty Twelve,WordPress themes,5766,2026-12
+Recharts,JavaScript graphics,5736,2026-12
+Shoptet,Ecommerce,5715,2026-12
+Postscript,Marketing automation,5699,2026-12
+JavaServer Faces,Web frameworks,5643,2026-12
+Engintron,Web server extensions,5640,2026-12
+Hextom Free Shipping Bar,Shopify apps,5634,2026-12
+Unas,Ecommerce,5623,2026-12
+Bazaarvoice Reviews,Reviews,5613,2026-12
+GetYourGuide,Appointment scheduling,5595,2026-12
+Getsitecontrol,Surveys; Widgets,5573,2026-12
+Kiwi Sizing,Personalisation,5561,2026-12
+Utiq,Advertising,5554,2026-12
+CanvasJS,JavaScript graphics,5544,2026-12
+ECharts,JavaScript graphics,5536,2026-12
+Liquid Web,Hosting; PaaS,5534,2026-12
+Buy me a coffee,Fundraising & donations; Widgets,5523,2026-12
+BugHerd,Issue trackers,5520,2026-12
+Loom,Livestreaming,5504,2026-12
+Notion,Page builders,5489,2026-12
+Advanced Custom Fields,WordPress plugins,5459,2026-12
+Fly.io,PaaS,5442,2026-12
+Enable,Accessibility,5420,2026-12
+Ikas,Ecommerce,5419,2026-12
+Ghost,Blogs; CMS,5398,2026-12
+APPLOVIN,Advertising,5396,2026-12
+Blazor,Web frameworks,5376,2026-12
+Bold Themes,WordPress themes,5368,2026-12
+Alia,Form builders; Shopify apps,5349,2026-12
+Pingdom RUM,RUM,5331,2026-12
+Chartbeat,Analytics,5296,2026-12
+Fera,Reviews,5282,2026-12
+GenerateBlocks,WordPress plugins,5265,2026-12
+QUIC.cloud,CDN; Caching; Performance,5258,2026-12
+Apple MapKit JS,Maps,5257,2026-12
+Jekyll,Static site generator,5249,2026-12
+OpenTable,Reservations & delivery,5249,2026-12
+Hoefler&Co,Font scripts,5247,2026-12
+Prismic,CMS,5243,2026-12
+The Hotels Network,Analytics; Personalisation,5235,2026-12
+Yett,Cookie compliance,5235,2026-12
+Product Hunt,Miscellaneous,5197,2026-12
+MailerLite plugin,WordPress plugins,5197,2026-12
+Sumo,Marketing automation; Widgets,5180,2026-12
+Bentobox,CMS; Reservations & delivery,5177,2026-12
+Intelligems,A/B Testing; Personalisation; Shopify apps,5160,2026-12
+Popmenu,CMS; Reservations & delivery,5155,2026-12
+Lightspeed eCom,Ecommerce,5155,2026-12
+ConvertKit,Email; Marketing automation,5146,2026-12
+EqualWeb,Accessibility,5131,2026-12
+PayPal Marketing Solutions,Analytics; Marketing automation,5126,2026-12
+Tyslo EasySell,Shopify apps,5123,2026-12
+Help Scout,Issue trackers; Live chat,5119,2026-12
+Powergap,Ecommerce,5070,2026-12
+Kentico CMS,CMS,5043,2026-12
+Phlox,WordPress themes,5041,2026-12
+Google Customer Reviews,Reviews,5017,2026-12
+Marfeel,Advertising; Analytics,5002,2026-12
+Hyros,Analytics,4976,2026-12
+Twenty Twenty-Five,WordPress themes,4949,2026-12
+Globo Pre-Order,Shopify apps,4926,2026-12
+Unbounce,Editors; Page builders,4921,2026-12
+Demandbase,Analytics; Personalisation,4914,2026-12
+Invoca,Analytics; Marketing automation,4913,2026-12
+Impact,Affiliate programs,4907,2026-12
+Megagroup CMS.S3,CMS,4893,2026-12
+Twenty Nineteen,WordPress themes,4876,2026-12
+GumGum,Advertising,4874,2026-12
+Reviews.io,Reviews,4859,2026-12
+Friendly Captcha,Security,4856,2026-12
+ipify,Geolocation,4852,2026-12
+Polyfill,JavaScript libraries,4836,2026-12
+Survicate,Surveys,4832,2026-12
+Apache Traffic Server,Web servers,4832,2026-12
+C,Programming languages,4831,2026-12
+Shareaholic,Widgets,4781,2026-12
+Campaign Monitor,Email; Marketing automation,4765,2026-12
+Angie,Web servers,4762,2026-12
+nopCommerce,Ecommerce,4758,2026-12
+jQuery Sparklines,JavaScript graphics,4758,2026-12
+Gumroad,Ecommerce,4755,2026-12
+JTL Shop,Ecommerce,4748,2026-12
+Understrap,WordPress themes,4742,2026-12
+Press Hueman,WordPress themes,4726,2026-12
+LiveJournal,Blogs,4709,2026-12
+eNamad,Miscellaneous,4659,2026-12
+ePages,Ecommerce,4648,2026-12
+Visual Composer,Page builders,4636,2026-12
+Yotpo Loyalty & Referrals,Loyalty & rewards,4607,2026-12
+World4You,Hosting,4601,2026-12
+Simple Analytics,Analytics,4597,2026-12
+FameThemes OnePress,WordPress themes,4590,2026-12
+JavaServer Pages,Web frameworks,4586,2026-12
+Insider,Customer data platform,4580,2026-12
+Monsido,Accessibility; Analytics; Cookie compliance,4559,2026-12
+Contabo,Hosting,4544,2026-12
+Cloudbeds,Appointment scheduling,4527,2026-12
+Bootstrap Table,JavaScript libraries,4516,2026-12
+Geniee,Advertising,4506,2026-12
+stores.jp,Ecommerce,4489,2026-12
+Twenty Fourteen,WordPress themes,4488,2026-12
+Aura,UI frameworks,4483,2026-12
+Hogan.js,JavaScript frameworks,4483,2026-12
+Nicepage,Page builders,4481,2026-12
+Tinybird,Analytics,4462,2026-12
+HulkApps Form Builder,Form builders; Shopify apps; Surveys,4461,2026-12
+OrbitFox,WordPress plugins,4451,2026-12
+WordPress VIP,PaaS,4422,2026-12
+ProcessWire,CMS,4399,2026-12
+Parse.ly,Analytics,4367,2026-12
+EasyDigitalDownloads,Ecommerce; WordPress plugins,4364,2026-12
+Segment Consent Manager ,Cookie compliance,4355,2026-12
+Themeansar Newsup,WordPress themes,4332,2026-12
+Erlang,Programming languages,4313,2026-12
+Mono.net,CMS,4304,2026-12
+Wordfence Login Security,Security; WordPress plugins,4297,2026-12
+WooCommerce PayPal Checkout Payment Gateway,WordPress plugins,4293,2026-12
+Essential Blocks,WordPress plugins,4275,2026-12
+Skimlinks,Affiliate programs,4273,2026-12
+Yandex.Cloud,PaaS,4238,2026-12
+Yandex.Cloud CDN,CDN,4238,2026-12
+Spatie Laravel Cookie Consent,Cookie compliance,4221,2026-12
+Ramda,JavaScript libraries,4214,2026-12
+RevenueHunt,Affiliate programs,4201,2026-12
+Summernote,Editors,4190,2026-12
+Ziggy,JavaScript libraries,4164,2026-12
+PressMaximum Customify,WordPress themes,4151,2026-12
+CNZZ,Analytics,4133,2026-12
+Hostinger Website Builder,Page builders,4109,2026-12
+Strato Website,CMS,4105,2026-12
+Showit,Page builders,4102,2026-12
+Qgiv,Fundraising & donations,4102,2026-12
+EC-CUBE,Ecommerce,4100,2026-12
+Donorbox,Fundraising & donations,4086,2026-12
+ShinyStat,Analytics,4083,2026-12
+Haravan,Ecommerce,4072,2026-12
+Tagembed,Content curation; Widgets,4056,2026-12
+amoCRM,CRM,4042,2026-12
+Twenty Fifteen,WordPress themes,4038,2026-12
+Panda CSS,UI frameworks,4037,2026-12
+WebSite X5,Editors,4023,2026-12
+Flying Pages,Performance; WordPress plugins,4012,2026-12
+Zipkin,Analytics,3953,2026-12
+EmbedSocial,Widgets,3950,2026-12
+Revy,Shopify apps,3928,2026-12
+Yandex.Direct,Advertising,3878,2026-12
+Statamic,CMS,3876,2026-12
+Plaid,Miscellaneous; Payment processors,3875,2026-12
+Bold Page Builder,Page builders; WordPress plugins,3872,2026-12
+Medallia,Analytics; Issue trackers; Surveys,3867,2026-12
+Base,Ecommerce,3866,2026-12
+Bulma,UI frameworks,3864,2026-12
+Sezzle,Buy now pay later; Payment processors,3854,2026-12
+K2,Miscellaneous,3848,2026-12
+Route,Fulfilment,3836,2026-12
+Transcend,Cookie compliance,3819,2026-12
+Ensighten,Tag managers,3819,2026-12
+Yampi Checkout,Payment processors,3814,2026-12
+Avis Verifies,Reviews,3810,2026-12
+Salesforce Commerce Cloud,Ecommerce,3785,2026-12
+SpurIT,Widgets,3777,2026-12
+Permutive,Miscellaneous,3764,2026-12
+Cxense,Personalisation; Segmentation,3740,2026-12
+UKFast,Hosting; PaaS,3739,2026-12
+Docusaurus,Documentation; Static site generator,3736,2026-12
+Fundraise Up,Fundraising & donations,3731,2026-12
+Bokeh,JavaScript graphics,3711,2026-12
+Mindbox,Marketing automation,3705,2026-12
+PIXIjs,JavaScript graphics,3704,2026-12
+BambooHR,Recruitment & staffing,3677,2026-12
+CS Cart,Ecommerce,3671,2026-12
+GoatCounter,Analytics,3671,2026-12
+Bizweb,Ecommerce,3666,2026-12
+Naive UI,UI frameworks,3648,2026-12
+Olark,Live chat,3646,2026-12
+Pocket,Widgets,3629,2026-12
+Hextom Ultimate Sales Boost,Shopify apps,3618,2026-12
+Twenty Thirteen,WordPress themes,3596,2026-12
+Teachable,LMS,3589,2026-12
+6sense,Marketing automation; Personalisation,3586,2026-12
+Silverstripe,CMS,3561,2026-12
+OptinMonster plugin,WordPress plugins,3558,2026-12
+Rewardful,Affiliate programs,3547,2026-12
+VTEX,Ecommerce,3542,2026-12
+Globo Form Builder,Form builders; Shopify apps,3528,2026-12
+Jumpseller,Ecommerce,3524,2026-12
+Webpushr,Marketing automation,3519,2026-12
+Press Customizr,WordPress themes,3510,2026-12
+ExpressionEngine,CMS,3480,2026-12
+SyntaxHighlighter,Miscellaneous,3449,2026-12
+LogRocket,Analytics,3427,2026-12
+Sleeknote,Marketing automation,3423,2026-12
+Astute Solutions,CRM,3423,2026-12
+Appsflyer,Analytics,3418,2026-12
+Clickbank,Affiliate programs,3380,2026-12
+SiteOrigin Vantage,WordPress themes,3379,2026-12
+HulkApps Infinite Product Options,Personalisation; Shopify apps,3373,2026-12
+Commanders Act TagCommander,Tag managers,3368,2026-12
+Supersized,JavaScript graphics,3355,2026-12
+inSales,Ecommerce,3350,2026-12
+Apache Wicket,Web frameworks,3344,2026-12
+Elementor Cloud,Hosting,3337,2026-12
+Chatra,Live chat,3330,2026-12
+Gambio,Ecommerce,3325,2026-12
+Discourse,Message boards,3321,2026-12
+Basis Technologies,Advertising,3313,2026-12
+Inspectlet,Analytics,3296,2026-12
+Re:amaze,Live chat,3295,2026-12
+BowNow,Marketing automation,3291,2026-12
+Sails.js,Web frameworks,3291,2026-12
+Tabby,Buy now pay later; Payment processors,3291,2026-12
+Ryviu,Reviews,3285,2026-12
+LoyaltyLion,Loyalty & rewards,3282,2026-12
+Personio,Recruitment & staffing,3280,2026-12
+ProvenExpert,Widgets,3279,2026-12
+Freshworks CRM,A/B Testing; CRM; Marketing automation,3278,2026-12
+Honeybadger,Issue trackers,3276,2026-12
+Salesforce Interaction Studio,Personalisation; Segmentation,3275,2026-12
+Signifyd,Analytics; Security,3269,2026-12
+Heroku,PaaS,3263,2026-12
+Barba.js,JavaScript libraries,3254,2026-12
+WP-Royal Ashe,WordPress themes,3247,2026-12
+Scalapay,Buy now pay later; Payment processors,3240,2026-12
+Brizy WordPress,Page builders; WordPress plugins,3224,2026-12
+YouCan,Ecommerce,3219,2026-12
+Hostiq,Hosting,3211,2026-12
+WorldShopping,Cross border ecommerce,3210,2026-12
+Shoplazza,Ecommerce,3210,2026-12
+AD EBiS,Advertising; Marketing automation,3202,2026-12
+Shoprenter,Ecommerce,3202,2026-12
+WP-Statistics,Analytics; WordPress plugins,3201,2026-12
+KineticJS,JavaScript graphics,3147,2026-12
+Ad Lightning,Advertising,3143,2026-12
+SharpSpring,Marketing automation,3142,2026-12
+<model-viewer>,Augmented reality,3129,2026-12
+Scala,Programming languages,3119,2026-12
+Primis,Advertising,3116,2026-12
+vcita,Appointment scheduling; CRM,3114,2026-12
+Mobirise,Page builders,3113,2026-12
+Seravo,Hosting; PaaS,3098,2026-12
+Slimbox 2,JavaScript libraries,3096,2026-12
+Wisepops,Marketing automation; Widgets,3095,2026-12
+Play,Web frameworks,3088,2026-12
+Branch,Analytics; Marketing automation,3074,2026-12
+Admitad,Affiliate programs,3073,2026-12
+CartStack,Cart abandonment,3063,2026-12
+Zendesk Sunshine Conversations,Live chat,3062,2026-12
+ElasticSuite,Search engines,3060,2026-12
+Zoominfo,Analytics,3050,2026-12
+LayoutHub,Page builders; Shopify apps,3048,2026-12
+Raygun,Issue trackers; RUM,3037,2026-12
+Shopify Buy Button,Shopify apps,3027,2026-12
+Twenty Eleven,WordPress themes,3023,2026-12
+WPS Visitor Counter,WordPress plugins,3022,2026-12
+Yoast SEO for Shopify,SEO; Shopify apps,3021,2026-12
+Swiffy Slider,JavaScript libraries,3013,2026-12
+Very Good Security,Security,3004,2026-12
+Hashtag Labs,Advertising,3001,2026-12
+Appcues,User onboarding,2990,2026-12
+DatoCMS,CMS,2978,2026-12
+Pimcore,CMS; Ecommerce,2976,2026-12
+Woostify,WordPress themes,2950,2026-12
+Freshchat,Live chat,2947,2026-12
+Pure Chat,Live chat,2935,2026-12
+Riot,JavaScript frameworks,2935,2026-12
+Thinkific,LMS,2927,2026-12
+Marko,UI frameworks; Web frameworks,2926,2026-12
+Payplug,Payment processors,2926,2026-12
+BlueConic,Customer data platform,2923,2026-12
+GoDaddy Website Builder,CMS,2923,2026-12
+Paylocity,Recruitment & staffing,2904,2026-12
+Uvicorn,Web servers,2903,2026-12
+MyFonts,Font scripts,2893,2026-12
+Resy,Reservations & delivery,2892,2026-12
+Birdeye,Marketing automation; Widgets,2890,2026-12
+Exhibit,JavaScript graphics,2879,2026-12
+mod_jk,Web server extensions,2874,2026-12
+Aweber,Email; Marketing automation,2868,2026-12
+InstantClick,JavaScript libraries; Performance,2865,2026-12
+Boost Commerce,Search engines; Shopify apps,2860,2026-12
+GitBook,Documentation,2858,2026-12
+Super Socializer,Authentication; WordPress plugins,2848,2026-12
+Slice,Reservations & delivery,2844,2026-12
+Kindful,Fundraising & donations,2836,2026-12
+Thrive Leads,WordPress plugins,2819,2026-12
+FirstPromoter,Affiliate programs,2811,2026-12
+Estore Compare,A/B Testing,2807,2026-12
+Blitz,Performance,2802,2026-12
+Welcart,Ecommerce; WordPress plugins,2800,2026-12
+Covet.pics,Content curation; Shopify apps,2787,2026-12
+Elevar,Analytics,2775,2026-12
+EmailJS,Email,2767,2026-12
+Yext,Miscellaneous; Search engines,2759,2026-12
+Rakuten,Affiliate programs,2758,2026-12
+Plone,CMS,2722,2026-12
+Dotdigital,Analytics; Marketing automation,2718,2026-12
+MaxMind,Browser fingerprinting; Geolocation,2712,2026-12
+Rakuten Advertising,Advertising,2708,2026-12
+BON Loyalty,Loyalty & rewards; Shopify apps,2706,2026-12
+Decibel,A/B Testing; Analytics,2701,2026-12
+Profitwell,Analytics,2689,2026-12
+Big Cartel,Ecommerce,2688,2026-12
+Alexa Certified Site Metrics,Analytics,2678,2026-12
+Tamara,Buy now pay later; Payment processors,2678,2026-12
+Drip,Marketing automation,2677,2026-12
+ServiceNow,Miscellaneous,2673,2026-12
+Java Servlet,Web frameworks,2663,2026-12
+History,Miscellaneous,2660,2026-12
+Gomag,Ecommerce,2646,2026-12
+Nextdoor Ads,Advertising,2643,2026-12
+Hello Bar,Widgets,2638,2026-12
+LiveAgent,Live chat,2638,2026-12
+Zakra,WordPress themes,2632,2026-12
+Hydrogen,JavaScript frameworks,2627,2026-12
+Reputon,Reviews; Shopify apps,2624,2026-12
+Wurfl,JavaScript libraries,2615,2026-12
+SAP Commerce Cloud,Ecommerce,2602,2026-12
+Beehiiv,Blogs,2600,2026-12
+Feefo,Reviews,2591,2026-12
+UmiJs,JavaScript frameworks,2587,2026-12
+JsObservable,JavaScript libraries,2580,2026-12
+JsRender,JavaScript libraries,2580,2026-12
+JsViews,JavaScript libraries,2580,2026-12
+ManyChat,Live chat; Marketing automation,2576,2026-12
+FreeBSD,Operating systems,2571,2026-12
+Xtra,WordPress themes,2567,2026-12
+PublishPress Blocks,WordPress plugins,2566,2026-12
+Marchex,Analytics,2565,2026-12
+Site Search 360,Search engines,2561,2026-12
+Eloqua,Marketing automation,2561,2026-12
+WHMCS,CMS,2557,2026-12
+Airtable,Widgets,2554,2026-12
+Granim.js,JavaScript libraries,2552,2026-12
+Zid,Ecommerce,2551,2026-12
+Marker,Issue trackers,2550,2026-12
+TurfJS,JavaScript libraries,2549,2026-12
+Web Worker Offloading,Performance; WordPress plugins,2523,2026-12
+Po.st,Widgets,2522,2026-12
+ResDiary,Reservations & delivery,2506,2026-12
+PushDaddy Whatsapp Chat,Cart abandonment; Shopify apps,2502,2026-12
+Paddle,Payment processors,2502,2026-12
+Mapp,Analytics; Marketing automation,2484,2026-12
+ActBlue,Fundraising & donations,2467,2026-12
+FilePond,JavaScript libraries,2465,2026-12
+Astra Widgets,Widgets; WordPress plugins,2463,2026-12
+Neon CRM,CRM; Fundraising & donations,2462,2026-12
+xCharts,JavaScript graphics,2458,2026-12
+Bold Product Options,Shopify apps,2454,2026-12
+BetterDocs,Documentation,2454,2026-12
+TrackJs,Analytics,2449,2026-12
+Vultr,PaaS,2446,2026-12
+Strikingly,CMS,2439,2026-12
+Microsoft SharePoint,CMS,2436,2026-12
+Botble CMS,CMS; Ecommerce,2434,2026-12
+RoundCube,Webmail,2434,2026-12
+Rise.ai,Loyalty & rewards; Referral marketing,2425,2026-12
+Nextcloud,Digital asset management; Miscellaneous,2422,2026-12
+Fast Bundle,Shopify apps,2422,2026-12
+ThemeGrill Spacious,WordPress themes,2415,2026-12
+Riskified,Analytics; Security,2410,2026-12
+BetterDocs plugin,WordPress plugins,2409,2026-12
+Klevu,Search engines,2392,2026-12
+Embedly,Widgets,2383,2026-12
+SPIP,CMS,2376,2026-12
+Emarsys,Customer data platform; Marketing automation,2362,2026-12
+Cozy AntiTheft,Shopify apps,2357,2026-12
+Acconsento.click,Cookie compliance,2355,2026-12
+ExtendThemes Mesmerize,WordPress themes,2353,2026-12
+SharpSpring Ads,Retargeting,2349,2026-12
+WebEngage,Marketing automation; Personalisation,2338,2026-12
+Skilldo,CMS,2335,2026-12
+Variti,Security,2329,2026-12
+Kameleoon,A/B Testing,2327,2026-12
+Bugcrowd,Security,2327,2026-12
+CoverManager,Reservations & delivery,2320,2026-12
+Muuri,JavaScript libraries,2314,2026-12
+osCommerce,Ecommerce,2311,2026-12
+Optimizely Content Management,CMS,2310,2026-12
+mod_perl,Web server extensions,2295,2026-12
+GTranslate app,Shopify apps; Translation,2267,2026-12
+IPB,Message boards,2263,2026-12
+Simvoly,Page builders,2263,2026-12
+Caldera Forms,Form builders; WordPress plugins,2261,2026-12
+LangShop,Shopify apps; Translation,2260,2026-12
+Salesforce Audience Studio,Customer data platform; Segmentation,2257,2026-12
+Elixir,Programming languages,2256,2026-12
+Phoenix Framework,Web frameworks,2254,2026-12
+Netlify Forms,Form builders,2253,2026-12
+PopularFX,WordPress themes,2245,2026-12
+i-mobile,Advertising,2243,2026-12
+Progress Sitefinity,CMS,2241,2026-12
+Piano,Personalisation,2241,2026-12
+Post Affiliate Pro,Affiliate programs,2241,2026-12
+Kong,Reverse proxies,2240,2026-12
+Cowboy,Web servers,2229,2026-12
+Sass,Programming languages,2214,2026-12
+Bubble,Page builders; Web frameworks,2211,2026-12
+SendPulse,Email; Marketing automation,2208,2026-12
+Oracle Dynamic Monitoring Service,Miscellaneous,2203,2026-12
+Oracle WebLogic Server,Web servers,2203,2026-12
+Ochanoko,Ecommerce,2189,2026-12
+Optimise,Advertising; Affiliate programs,2183,2026-12
+WildJar,Analytics,2165,2026-12
+Wufoo,Surveys,2158,2026-12
+SpeedCurve,RUM,2154,2026-12
+Emergent,CMS,2136,2026-12
+Keybase,Security,2135,2026-12
+Twenty Ten,WordPress themes,2124,2026-12
+FlippingBook,Widgets,2121,2026-12
+Qualified,Live chat; Marketing automation,2119,2026-12
+Drift,Live chat,2116,2026-12
+Qwik,Web frameworks,2111,2026-12
+DonorPerfect,Fundraising & donations,2110,2026-12
+Network for Good,Fundraising & donations,2108,2026-12
+Medium,Blogs,2108,2026-12
+iGoDigital,Personalisation,2107,2026-12
+GetResponse,Email; Marketing automation,2104,2026-12
+ApexChat,Live chat,2103,2026-12
+AT Internet Analyzer,Analytics,2097,2026-12
+Booking.com,Affiliate programs,2097,2026-12
+Exponea,Customer data platform,2095,2026-12
+Cloudflare Stream,Livestreaming; Video players,2084,2026-12
+ShopGold,Ecommerce,2078,2026-12
+Naver Maps,Maps,2074,2026-12
+Sizmek,Advertising,2073,2026-12
+CookieHub,Cookie compliance,2071,2026-12
+UpSellit,Cart abandonment,2071,2026-12
+SeQura,Buy now pay later,2062,2026-12
+Zip,Buy now pay later; Payment processors,2055,2026-12
+Workable,Recruitment & staffing,2054,2026-12
+Zimbra,Webmail,2051,2026-12
+EasyStore,Ecommerce,2049,2026-12
+NVD3,JavaScript graphics,2044,2026-12
+BookThatApp,Appointment scheduling; Shopify apps,2041,2026-12
+Navegg,Analytics,2039,2026-12
+Digismoothie Candy Rack,Shopify apps,2020,2026-12
+Wigzo,Marketing automation,2016,2026-12
+CleverTap,Analytics; Marketing automation,2011,2026-12
+Tradedoubler,Affiliate programs,2002,2026-12
+Here,Maps,1997,2026-12
+VitePress,Static site generator,1995,2026-12
+Apollo13Themes Rife,WordPress themes,1989,2026-12
+Dokan,Ecommerce,1988,2026-12
+SalesFire,Personalisation; Search engines,1986,2026-12
+SALESmanago,Customer data platform; Marketing automation,1985,2026-12
+Fourthwall,Ecommerce,1980,2026-12
+Delacon,Analytics,1978,2026-12
+MkDocs,Documentation,1976,2026-12
+AFThemes CoverNews,WordPress themes,1973,2026-12
+Skai,Analytics,1972,2026-12
+Global-e,Cross border ecommerce,1966,2026-12
+FusionCharts,JavaScript graphics,1960,2026-12
+Luigi’s Box,Analytics; Search engines,1959,2026-12
+RecoverMyCart,Personalisation; Shopify apps,1953,2026-12
+Leadster,Live chat,1950,2026-12
+Shaka Player,Video players,1945,2026-12
+Aniview Ad Server,Advertising,1927,2026-12
+Salesforce Service Cloud,CRM; Live chat,1925,2026-12
+GeeTest,Security,1921,2026-12
+BEM,JavaScript frameworks,1913,2026-12
+AccessTrade,Affiliate programs,1907,2026-12
+Genesys Cloud,Email; Marketing automation; Widgets,1906,2026-12
+Recurly,Payment processors,1904,2026-12
+Oxi Social Login,Authentication,1899,2026-12
+MindBody,Appointment scheduling; Widgets,1890,2026-12
+Albacross,Analytics; Retargeting,1889,2026-12
+TruValidate,Browser fingerprinting; Security,1889,2026-12
+Polymer,JavaScript frameworks,1881,2026-12
+Connectif,Marketing automation; Personalisation,1880,2026-12
+Moneris,Payment processors,1880,2026-12
+Shopify Web Components,Web frameworks,1878,2026-12
+AdOcean,Advertising,1874,2026-12
+Cocos2d,Miscellaneous,1871,2026-12
+Flowbite,UI frameworks,1860,2026-12
+Broadstreet,Advertising,1854,2026-12
+LearnWorlds,LMS,1845,2026-12
+Rokt,Personalisation,1839,2026-12
+MachoThemes NewsMag,WordPress themes,1839,2026-12
+Distributor,WordPress plugins,1836,2026-12
+Think Up Themes Consulting,WordPress themes,1835,2026-12
+microCMS,CMS,1834,2026-12
+Phoenix LiveView,Web frameworks,1828,2026-12
+Ultimate GDPR & CCPA,Cookie compliance; WordPress plugins,1825,2026-12
+Adobe Experience Manager Edge Delivery Services,CMS,1811,2026-12
+FastComet,Hosting,1808,2026-12
+Sailthru,Email; Marketing automation; Personalisation,1799,2026-12
+Kadence WP Virtue,WordPress themes,1798,2026-12
+mParticle,Customer data platform,1796,2026-12
+MoEngage,Analytics; Marketing automation,1787,2026-12
+Blotout EdgeTag,Marketing automation,1770,2026-12
+Spring,Web frameworks,1764,2026-12
+Omnisend Email Marketing & SMS,Shopify apps,1762,2026-12
+RevolverMaps,Maps,1761,2026-12
+Contentstack,CMS,1759,2026-12
+CyberChimps Responsive,WordPress themes,1748,2026-12
+wpCache,Caching; WordPress plugins,1740,2026-12
+CareCart Sales Pop Up,Shopify apps; Widgets,1732,2026-12
+Microsoft Visual Studio,Development,1731,2026-12
+Richpanel,CRM,1730,2026-12
+Ethers,JavaScript libraries,1730,2026-12
+WebFactory Maintenance,WordPress plugins,1728,2026-12
+Bookeo,Appointment scheduling,1726,2026-12
+Weblium,CMS; Ecommerce,1722,2026-12
+SAP Customer Data Cloud Sign-in,Authentication,1721,2026-12
+AccuWeather,Widgets,1715,2026-12
+Yampi Virtual store,Ecommerce,1712,2026-12
+Quantum Metric,Analytics,1707,2026-12
+Smarter Click,Retargeting,1705,2026-12
+Cloudimage,CDN; Digital asset management,1699,2026-12
+Oracle Application Express,Page builders,1695,2026-12
+Discuz! X,Message boards,1690,2026-12
+Clerk.io,Personalisation,1687,2026-12
+Bold Subscriptions,Shopify apps,1680,2026-12
+Instana,Analytics; Issue trackers; RUM,1663,2026-12
+ThemeGrill Flash,WordPress themes,1662,2026-12
+Accessible360,Accessibility,1661,2026-12
+eSputnik,Customer data platform; Marketing automation,1648,2026-12
+Partnerize,Affiliate programs,1646,2026-12
+Mews,Appointment scheduling,1643,2026-12
+ThemezHut HitMag,WordPress themes,1638,2026-12
+IdoSell Shop,Ecommerce,1636,2026-12
+Builder.io,CMS,1634,2026-12
+Affiliate B,Advertising; Affiliate programs,1628,2026-12
+Microsoft HTTPAPI,Web servers,1624,2026-12
+Carrot quest,Analytics; Live chat,1621,2026-12
+WP Automatic,WordPress plugins,1619,2026-12
+Commanders Act TrustCommander,Cookie compliance,1617,2026-12
+AddShoppers,Analytics; Widgets,1616,2026-12
+Pipedrive,CRM; Live chat,1615,2026-12
+SimpleSAMLphp,Authentication,1610,2026-12
+Zipify Pages,Page builders; Shopify apps,1608,2026-12
+Amazon EC2,Web servers,1604,2026-12
+Accessibility Toolbar Plugin,Accessibility,1604,2026-12
+Plotly,JavaScript graphics,1600,2026-12
+SmugMug,Photo galleries,1599,2026-12
+Brightcove,Video players,1594,2026-12
+Ordersify Product Alerts,Shopify apps,1587,2026-12
+LivePerson,Live chat,1586,2026-12
+Kudobuzz,Reviews,1582,2026-12
+mod_wsgi,Web server extensions,1580,2026-12
+Shogun Frontend,Ecommerce frontends,1579,2026-12
+Omni CMS,CMS,1576,2026-12
+Shift4Shop,CMS; Ecommerce,1575,2026-12
+MyLiveChat,Live chat,1575,2026-12
+Recruitee,Recruitment & staffing,1563,2026-12
+Rain,Ecommerce,1562,2026-12
+Monetate,A/B Testing; Personalisation,1552,2026-12
+AppDynamics,Analytics; RUM,1551,2026-12
+ClustrMaps Widget,Maps,1544,2026-12
+GetFeedback,Issue trackers,1530,2026-12
+cPanel,Hosting panels,1528,2026-12
+ThinkPHP,Web frameworks,1525,2026-12
+XSLT,Programming languages,1524,2026-12
+GemPages,Page builders; Shopify apps,1522,2026-12
+Weblication,CMS,1518,2026-12
+ArcGIS API for JavaScript,Maps,1513,2026-12
+UserLike,Live chat,1503,2026-12
+Pagely,Hosting; PaaS,1492,2026-12
+Milestone CMS,CMS,1492,2026-12
+BrightEdge,SEO,1488,2026-12
+GoDaddy Go,WordPress themes,1479,2026-12
+PushOwl Web Push Notifications,Cart abandonment; Shopify apps,1474,2026-12
+BuddyPress,WordPress plugins,1470,2026-12
+TrafficStars,Advertising,1467,2026-12
+IP2Location.io,Geolocation,1467,2026-12
+AcuityAds,Advertising,1463,2026-12
+Salesloft,Marketing automation,1463,2026-12
+Auth0,Authentication,1461,2026-12
+JuicyAds,Advertising,1458,2026-12
+WEN Themes Education Hub,WordPress themes,1458,2026-12
+CreateJS,CDN,1457,2026-12
+Zocdoc,Appointment scheduling,1453,2026-12
+Tapfiliate,Affiliate programs,1451,2026-12
+Meteor,JavaScript frameworks; Web frameworks,1449,2026-12
+EveryAction,Fundraising & donations,1446,2026-12
+EthicalAds,Advertising,1444,2026-12
+GiveCampus,Fundraising & donations,1443,2026-12
+ClickFunnels,Marketing automation; Page builders,1442,2026-12
+Thrive Ultimatum,WordPress plugins,1437,2026-12
+Loggly,Analytics,1437,2026-12
+PureCars,Ecommerce,1434,2026-12
+Tealium Consent Management,Cookie compliance,1432,2026-12
+ClickDimensions,Marketing automation,1429,2026-12
+JoomShopping,Ecommerce,1429,2026-12
+SIDEARM Sports,CMS,1423,2026-12
+Klaviyo Reviews,Reviews,1423,2026-12
+Chaport,Live chat,1417,2026-12
+ConvertFlow,A/B Testing; Analytics,1411,2026-12
+Frappe,Web frameworks,1406,2026-12
+DHTMLX,JavaScript libraries,1405,2026-12
+Shoper,Ecommerce,1405,2026-12
+GreatPages,Page builders,1402,2026-12
+Login with Amazon,Authentication,1401,2026-12
+Drupal Commerce,Ecommerce,1397,2026-12
+Customer.io,Marketing automation,1395,2026-12
+Societe des Avis Garantis,Reviews; WordPress plugins,1393,2026-12
+Commerce7,Ecommerce,1393,2026-12
+Booking.com widget,Widgets,1386,2026-12
+Fomo,Marketing automation,1377,2026-12
+SevenRooms,Appointment scheduling; Widgets,1376,2026-12
+USWDS,UI frameworks,1368,2026-12
+GOV.UK Frontend,UI frameworks,1360,2026-12
+Site24x7,RUM,1360,2026-12
+Starlight,Documentation; Static site generator,1359,2026-12
+PriceSpider,Customer data platform,1356,2026-12
+Simple Machines Forum,Message boards,1354,2026-12
+Tealium AudienceStream,Segmentation,1352,2026-12
+KueskiPay,Buy now pay later; Payment processors,1351,2026-12
+Monkcommerce,Ecommerce,1350,2026-12
+Checkout.com,Payment processors,1345,2026-12
+Flask,Web frameworks; Web servers,1333,2026-12
+PowerReviews,Reviews,1331,2026-12
+Queue-it,Performance,1324,2026-12
+Orchard Core,CMS,1322,2026-12
+CCV Shop,Ecommerce,1321,2026-12
+Zakeke,Personalisation,1320,2026-12
+Nosto,A/B Testing; Personalisation,1319,2026-12
+Alibaba Cloud Verification Code,Security,1317,2026-12
+Essential JS 2,JavaScript frameworks; JavaScript libraries,1316,2026-12
+Yola,Page builders,1316,2026-12
+Helixo UFE,Shopify apps,1315,2026-12
+eKomi,Widgets,1310,2026-12
+Creatium,Page builders,1308,2026-12
+ISAY,CMS,1302,2026-12
+Konduto,Security,1297,2026-12
+Sprig plugin,Miscellaneous,1294,2026-12
+Mantine,UI frameworks,1292,2026-12
+WP Portfolio,WordPress plugins,1291,2026-12
+Reservio,Appointment scheduling; Reservations & delivery,1288,2026-12
+a-blog cms,CMS,1283,2026-12
+snigel AdEngine,Advertising,1279,2026-12
+TownNews,CMS,1277,2026-12
+Atlassian Jira Issue Collector,Development; Issue trackers,1275,2026-12
+Digioh,Form builders,1275,2026-12
+Antee IPO,CMS,1274,2026-12
+Transcy,Shopify apps; Translation,1272,2026-12
+Volusion,Ecommerce,1269,2026-12
+MageWorx Search Autocomplete,Search engines,1269,2026-12
+Grav,CMS,1267,2026-12
+Google Forms,Form builders,1266,2026-12
+Etix,Ticket booking,1265,2026-12
+Theme Horse NewsCard,WordPress themes,1263,2026-12
+Digistore24,Affiliate programs,1263,2026-12
+Asgaros Forum,Message boards; WordPress plugins,1260,2026-12
+Vant,UI frameworks,1255,2026-12
+34SP.com,Hosting,1252,2026-12
+Tolt,Affiliate programs,1250,2026-12
+YMQ Product Options Variant Option,Shopify apps,1246,2026-12
+Koha,DMS,1245,2026-12
+eWAY Payments,Payment processors,1244,2026-12
+LINE Login,Authentication,1241,2026-12
+Retail Rocket,Personalisation,1238,2026-12
+mod_ssl,Web server extensions,1235,2026-12
+Refersion,Advertising; Affiliate programs,1231,2026-12
+Keap,CRM,1226,2026-12
+Q4,CRM,1225,2026-12
+Histats,Analytics,1222,2026-12
+Mermaid,JavaScript graphics,1219,2026-12
+Media.net,Advertising,1217,2026-12
+YooMoney,Payment processors,1216,2026-12
+HTTP/2,Miscellaneous,1211,2026-12
+Peek,Appointment scheduling; Widgets,1209,2026-12
+Neos Flow,Web frameworks,1207,2026-12
+Slimbox,JavaScript libraries,1201,2026-12
+Tiqets,Affiliate programs; Widgets,1197,2026-12
+Dynamic Yield,A/B Testing; Personalisation,1195,2026-12
+Izooto,Marketing automation; Widgets,1193,2026-12
+Woltlab Community Framework,CMS,1192,2026-12
+WebAssembly,Programming languages,1192,2026-12
+SHE Media,Advertising,1191,2026-12
+FlagSmith,Feature management,1187,2026-12
+Trackify X,Analytics; Shopify apps,1183,2026-12
+Colorlib Sparkling,WordPress themes,1182,2026-12
+Flocktory,Loyalty & rewards; Referral marketing,1180,2026-12
+Flazio,CMS; Page builders,1180,2026-12
+UptimeRobot,Issue trackers,1178,2026-12
+WeltPixel Pearl Theme,Miscellaneous,1174,2026-12
+Back In Stock,Shopify apps,1172,2026-12
+Graphene,WordPress themes,1170,2026-12
+Texthelp,Accessibility,1167,2026-12
+Quantcast Choice,Cookie compliance,1167,2026-12
+Immutable.js,JavaScript libraries,1160,2026-12
+Aurelia,JavaScript frameworks,1158,2026-12
+Atome,Buy now pay later,1157,2026-12
+Neos CMS,CMS,1157,2026-12
+Mollie,Payment processors,1150,2026-12
+ASP.NET Boilerplate,Web frameworks,1149,2026-12
+Sitevision CMS,CMS,1146,2026-12
+Squiz Matrix,CMS,1145,2026-12
+Frontify,Digital asset management,1145,2026-12
+STN Video,Advertising; Video players,1142,2026-12
+BoldGrid,Blogs; CMS; WordPress plugins,1140,2026-12
+Webgains,Affiliate programs,1136,2026-12
+Lever,Recruitment & staffing,1132,2026-12
+ViaBill,Buy now pay later,1119,2026-12
+Bold Upsell,Shopify apps,1118,2026-12
+LandingPress,WordPress themes,1118,2026-12
+ClearSale,Analytics,1117,2026-12
+Ueeshop,Ecommerce,1113,2026-12
+Lagoon,PaaS,1110,2026-12
+F5 BigIP,Reverse proxies,1108,2026-12
+MemberStack,CMS,1102,2026-12
+Affiliatly,Affiliate programs,1101,2026-12
+Unruly,Advertising,1100,2026-12
+VerticalScope,Advertising,1095,2026-12
+YUI Doc,Documentation,1090,2026-12
+Digital Showroom,Ecommerce,1090,2026-12
+WebsiteBuilder,Page builders,1087,2026-12
+UsableNet,Accessibility,1087,2026-12
+Abicart,Ecommerce,1086,2026-12
+Twenty Twenty-Four,WordPress themes,1082,2026-12
+AddEvent,Appointment scheduling,1080,2026-12
+Sinatra,WordPress themes,1074,2026-12
+Packlink PRO,Shipping carriers; Shopify apps,1072,2026-12
+EKM,Ecommerce,1072,2026-12
+Stitches,Development; JavaScript frameworks,1065,2026-12
+NetSuite,Ecommerce,1063,2026-12
+Amazon CloudWatch RUM,RUM,1062,2026-12
+DX1,CRM,1061,2026-12
+Trengo,Live chat,1054,2026-12
+e-goi,Email; Marketing automation,1051,2026-12
+OneAll,Authentication,1050,2026-12
+Gravitec,Widgets,1050,2026-12
+Xajax,JavaScript libraries,1050,2026-12
+vBulletin,Message boards,1044,2026-12
+Glopal,Cross border ecommerce,1041,2026-12
+LyraThemes Kale,WordPress themes,1034,2026-12
+Tapcart,Miscellaneous,1032,2026-12
+Trustvox,Reviews,1029,2026-12
+Quickbutik,Ecommerce,1023,2026-12
+Ookla Speedtest Custom,Widgets,1022,2026-12
+Trinity Audio,Widgets,1022,2026-12
+Page Builder Framework,WordPress themes,1015,2026-12
+Bsale,Ecommerce,1013,2026-12
+PythonAnywhere,Hosting; PaaS,1012,2026-12
+MyCashFlow,Ecommerce,1009,2026-12
+Beehiiv RSS feed,Feed readers,1009,2026-12
+Loqate,Miscellaneous,1007,2026-12
+SummerCart,Ecommerce,1003,2026-12
+Nukeviet CMS,CMS,1002,2026-12
+EX.CO,Widgets,998,2026-12
+Sulu,CMS,992,2026-12
+Oct8ne,Live chat,985,2026-12
+plentymarkets,Ecommerce,985,2026-12
+GiveSmart,Fundraising & donations,985,2026-12
+Frames,WordPress plugins,982,2026-12
+Futurio,WordPress themes,981,2026-12
+Comm100,Live chat,977,2026-12
+Everflow,Analytics,976,2026-12
+Mapplic,Maps,976,2026-12
+ReadMe,CMS; Documentation,974,2026-12
+XOOPS,CMS,974,2026-12
+ElasticPress,WordPress plugins,974,2026-12
+Postpay,Buy now pay later,974,2026-12
+UMI.CMS,CMS,970,2026-12
+Jetty,Web servers,968,2026-12
+Phaser,JavaScript frameworks,967,2026-12
+Section.io,CDN,964,2026-12
+TrustYou,Widgets,964,2026-12
+GoDaddy Primer,WordPress themes,963,2026-12
+FormAssembly,Form builders,963,2026-12
+AT Internet XiTi,Analytics,959,2026-12
+SiteMinder,Appointment scheduling; Widgets,957,2026-12
+Alli,SEO,956,2026-12
+Act-On,Marketing automation,955,2026-12
+Coveo,Personalisation; Search engines,954,2026-12
+Bloomreach Discovery,A/B Testing; Search engines,953,2026-12
+Zakeke Visual Customizer,Personalisation; Shopify apps,950,2026-12
+Frequently Bought Together,Shopify apps,949,2026-12
+Affilae,Affiliate programs,948,2026-12
+Octane AI,Live chat; Widgets,946,2026-12
+Sky-Shop,Ecommerce,946,2026-12
+Front Chat,Live chat,946,2026-12
+Tencent Waterproof Wall,Hosting panels; Security,944,2026-12
+LimeSpot,Personalisation,942,2026-12
+Avada Size Chart,Shopify apps,941,2026-12
+City Hive,Ecommerce,940,2026-12
+idCloudHost,Hosting,940,2026-12
+WEBDEV,Editors,940,2026-12
+OpenCms,CMS,936,2026-12
+Future Shop,Ecommerce,936,2026-12
+WalkMe,User onboarding,933,2026-12
+SnapEngage,Live chat,928,2026-12
+ThemeGrill Accelerate,WordPress themes,928,2026-12
+Yektanet,Advertising,928,2026-12
+HCL Commerce,Ecommerce,925,2026-12
+WP-Royal Bard,WordPress themes,924,2026-12
+Tabarnapp,Shopify apps,922,2026-12
+Lemon Squeezy,Payment processors,922,2026-12
+Provide Support,Live chat,921,2026-12
+Pixieset Store,Ecommerce,920,2026-12
+Statsig,Analytics; Feature management,917,2026-12
+Zen Cart,Ecommerce,913,2026-12
+Heartland Payment Systems,Payment processors,910,2026-12
+BandsInTown Events Widget,Widgets,908,2026-12
+Evidon,Cookie compliance,906,2026-12
+Podia,Ecommerce; LMS,902,2026-12
+Doppler,Email,897,2026-12
+Anthology Encompass,CRM,897,2026-12
+Woopra,Analytics,895,2026-12
+Kontent.ai,CMS,894,2026-12
+lighttpd,Web servers,892,2026-12
+Fat-Free Framework,Web frameworks,892,2026-12
+Bitcoin,Payment processors,886,2026-12
+Dreamdata,Analytics; Marketing automation,883,2026-12
+Chargebee,Payment processors,883,2026-12
+Clutch,Reviews; Widgets,881,2026-12
+jqPlot,JavaScript graphics,881,2026-12
+Nativo,Advertising,880,2026-12
+Taggbox,Widgets,873,2026-12
+plentyShop LTS,Ecommerce,872,2026-12
+Brizy Cloud,CMS; Page builders,871,2026-12
+OnePress Social Locker,WordPress plugins,871,2026-12
+A-Frame,JavaScript graphics,870,2026-12
+Canny,Issue trackers,869,2026-12
+AfterShip Returns Center,Returns,863,2026-12
+Listrak,Customer data platform; Marketing automation,854,2026-12
+Netcore Cloud,Customer data platform; Marketing automation,853,2026-12
+Termly,Cookie compliance,850,2026-12
+Conekta,Payment processors,850,2026-12
+Unbxd,Personalisation; Search engines,849,2026-12
+Pygments,Miscellaneous,849,2026-12
+Resmio,Reservations & delivery,847,2026-12
+ThemezHut Bam,WordPress themes,843,2026-12
+iAdvize,Live chat,841,2026-12
+ERPNext,CMS,840,2026-12
+Rive,JavaScript graphics,839,2026-12
+Thelia,CMS; Ecommerce,828,2026-12
+Adobe Portfolio,Page builders,826,2026-12
+Semplice,Page builders; WordPress themes,825,2026-12
+Hosting Ukraine,Hosting,825,2026-12
+Chili Piper,Appointment scheduling,825,2026-12
+Systeme.io,Marketing automation,824,2026-12
+Avacy,Cookie compliance,822,2026-12
+WiziShop,Ecommerce,820,2026-12
+SoteShop,Ecommerce,810,2026-12
+GitLab,Development; Issue trackers,808,2026-12
+Ada,Live chat,806,2026-12
+PHPDebugBar,Development,802,2026-12
+Themebeez Cream Magazine,WordPress themes,802,2026-12
+Shopify Consent Management,Cookie compliance; Shopify apps,801,2026-12
+Oracle BlueKai,Segmentation,801,2026-12
+iHomefinder IDX,Miscellaneous,800,2026-12
+Landbot,Live chat,798,2026-12
+Slider Captcha,Security,797,2026-12
+User Accessibility,Accessibility,795,2026-12
+MyBB,Message boards,794,2026-12
+GeneXus,Programming languages,792,2026-12
+AdonisJS,Web frameworks,792,2026-12
+EcForce,Ecommerce,790,2026-12
+Fedora,Operating systems,788,2026-12
+Bambuser,Livestreaming,787,2026-12
+Sphinx,Documentation,784,2026-12
+Lytics,Customer data platform,783,2026-12
+Cryout Creations Fluida,WordPress themes,781,2026-12
+Signal,Marketing automation; Tag managers,777,2026-12
+Movable Ink,Personalisation,776,2026-12
+Craft Commerce,Ecommerce,775,2026-12
+WidgetWhats,Live chat,771,2026-12
+NSW Design System,UI frameworks,770,2026-12
+Asana,Issue trackers,769,2026-12
+Cargo,Page builders,769,2026-12
+Cross Sell,Personalisation,765,2026-12
+Spotify Web API,Miscellaneous,761,2026-12
+Open Web Analytics,Analytics,760,2026-12
+J2Store,Ecommerce,759,2026-12
+EPrints,Miscellaneous,757,2026-12
+Klaviyo Data Platform,Customer data platform,757,2026-12
+jQuery DevBridge Autocomplete,JavaScript libraries,754,2026-12
+BuySellAds,Advertising,754,2026-12
+Justuno,Cart abandonment; Personalisation,750,2026-12
+Exemptify,Cross border ecommerce; Shopify apps,749,2026-12
+Amobee,Advertising,749,2026-12
+ExoClick,Advertising,748,2026-12
+Transifex,JavaScript frameworks,748,2026-12
+CMS Made Simple,CMS,744,2026-12
+Adobe DTM,Tag managers,741,2026-12
+Irroba,Ecommerce,739,2026-12
+E-monsite,CMS,739,2026-12
+CiviCRM,CRM,739,2026-12
+eBay Partner Network,Affiliate programs; Referral marketing,737,2026-12
+ConveyThis,Translation,736,2026-12
+Bold Custom Pricing,Shopify apps,734,2026-12
+Sublime,Advertising,733,2026-12
+WooCommerce Blocks,WordPress plugins,731,2026-12
+Canvas LMS,LMS,730,2026-12
+Userflow,User onboarding,730,2026-12
+Beeketing,Marketing automation,729,2026-12
+CPABuild,Affiliate programs,729,2026-12
+OutSystems,Development,728,2026-12
+QuickSell,Ecommerce,728,2026-12
+WebToffee Stripe Payment Plugin for WooCommerce,WordPress plugins,727,2026-12
+Intercom Articles,Documentation,718,2026-12
+MotoCMS,CMS,717,2026-12
+WP Puzzle Basic,WordPress themes,715,2026-12
+Satori,Marketing automation,714,2026-12
+eZ Publish,CMS; Ecommerce,713,2026-12
+Uscreen,Video players,713,2026-12
+RateParity,Widgets,712,2026-12
+Yandex SmartCaptcha,Security,712,2026-12
+Go,Programming languages,712,2026-12
+Noibu,Issue trackers,710,2026-12
+Apple Business Chat,Live chat,709,2026-12
+SoftTr,Ecommerce,707,2026-12
+Microsoft Authentication,Authentication; JavaScript libraries,706,2026-12
+Omniconvert,A/B Testing,706,2026-12
+Carts Guru,Email; Marketing automation,703,2026-12
+Arc XP,CMS; Digital asset management,703,2026-12
+Flying Analytics,WordPress plugins,703,2026-12
+Readymag,Page builders,702,2026-12
+Flat UI,UI frameworks,700,2026-12
+NagishLi,Accessibility,699,2026-12
+CoreUI,UI frameworks,699,2026-12
+Dynamicweb,CMS; Ecommerce,698,2026-12
+Gameball,Loyalty & rewards,697,2026-12
+Thrive Quiz Builder,WordPress plugins,697,2026-12
+Paths.js,JavaScript graphics,696,2026-12
+SitePad,Static site generator,695,2026-12
+Growave,Authentication; Marketing automation,690,2026-12
+Squeezely,Customer data platform,690,2026-12
+Forethought Solve,Widgets,690,2026-12
+Themonic Iconic One,WordPress themes,689,2026-12
+OpenCities,CMS,687,2026-12
+HikeOrders,Accessibility,687,2026-12
+TRUENDO,Cookie compliance,687,2026-12
+autoComplete.js,JavaScript libraries,684,2026-12
+WebAdministrator CMS,CMS,684,2026-12
+SmartRecruiters,Recruitment & staffing,684,2026-12
+Adobe GoLive,Editors,684,2026-12
+Kaira Vogue,WordPress themes,682,2026-12
+Centminmod,Web servers,679,2026-12
+Weaver Xtreme,WordPress themes,677,2026-12
+Vanco Payment Solutions,Fundraising & donations; Payment processors,676,2026-12
+Resova,Appointment scheduling,676,2026-12
+Baidu Maps,Maps,676,2026-12
+MysteryThemes News Portal,WordPress themes,675,2026-12
+HockeyStack,Analytics,673,2026-12
+DokuWiki,Wikis,671,2026-12
+Shopapps,Shopify apps,669,2026-12
+Amplience,CMS,668,2026-12
+Brightspot,CMS,666,2026-12
+Bloomreach,CMS,664,2026-12
+Goftino,Live chat,662,2026-12
+ThemeZee Donovan,WordPress themes,661,2026-12
+Zonos,Cross border ecommerce,658,2026-12
+Accentuate Custom Fields,Shopify apps,658,2026-12
+Pixieset Website,CMS; Page builders,657,2026-12
+Statically,CDN,656,2026-12
+WideBundle,Shopify apps,655,2026-12
+emBlue,Email; Marketing automation,654,2026-12
+Gentoo,Operating systems,652,2026-12
+Swagger UI,Documentation,650,2026-12
+Atlassian Jira,Issue trackers,649,2026-12
+ReturnGO,Returns,646,2026-12
+Upserve,Reservations & delivery,646,2026-12
+Colorlib Shapely,WordPress themes,644,2026-12
+Gladly,CRM; Live chat,642,2026-12
+Auth0 Lock,Authentication,642,2026-12
+Oxatis,Ecommerce,640,2026-12
+AdScale,Advertising,639,2026-12
+Constructor.io,Search engines,638,2026-12
+Preline UI,UI frameworks,637,2026-12
+Formitable,Reservations & delivery,637,2026-12
+Zope,Web servers,636,2026-12
+Customily,Personalisation,634,2026-12
+Avanser,Analytics,633,2026-12
+Instatus,Issue trackers,630,2026-12
+DPlayer,Video players,629,2026-12
+ThreatMetrix,Browser fingerprinting; Security,628,2026-12
+Podsights,Advertising,628,2026-12
+Bazaarvoice Curation,Content curation,627,2026-12
+FastPixel,Caching; WordPress plugins,626,2026-12
+uRemediate,Accessibility,626,2026-12
+Personizely,Personalisation,623,2026-12
+Omeka,CMS,623,2026-12
+Oracle Commerce,Ecommerce,621,2026-12
+ShopBase,Cross border ecommerce; Ecommerce,619,2026-12
+Vaadin,Web frameworks,616,2026-12
+SeedProd Coming Soon,Page builders; WordPress plugins,613,2026-12
+Skio,Shopify apps,611,2026-12
+ReviewSolicitors,Reviews,610,2026-12
+Beamer,Feature management,608,2026-12
+Site Meter,Analytics,606,2026-12
+MainAd,Advertising,604,2026-12
+Themebeez Orchid Store,WordPress themes,604,2026-12
+_hyperscript ,JavaScript libraries,603,2026-12
+Kaltura,Livestreaming; Video players,602,2026-12
+My Food Link,Ecommerce,601,2026-12
+PushPushGo,Marketing automation,601,2026-12
+Shanon,Marketing automation,599,2026-12
+Fork Awesome,Font scripts,599,2026-12
+mod_dav,Web server extensions,598,2026-12
+Magisto,Video players,597,2026-12
+AndersNoren Hemingway,WordPress themes,597,2026-12
+X-Cart,Ecommerce,596,2026-12
+Rezdy,Appointment scheduling; Widgets,595,2026-12
+Cryout Creations Bravada,WordPress themes,595,2026-12
+Akamai Web Application Protector,Security,594,2026-12
+Aplazame,Buy now pay later; Payment processors,592,2026-12
+UserZoom,A/B Testing; Analytics,592,2026-12
+Trumba,Appointment scheduling,592,2026-12
+Foursixty,Content curation,589,2026-12
+OrderLogic app,Shopify apps,588,2026-12
+Sections.design Shopify App Optimization,Performance; Shopify apps,587,2026-12
+Virtuous,Fundraising & donations,585,2026-12
+Hexo,Static site generator,585,2026-12
+Foxy.io,Ecommerce,584,2026-12
+WordPress Default,WordPress themes,584,2026-12
+Bold Bundles,Shopify apps,582,2026-12
+FalguniThemes Nisarg,WordPress themes,582,2026-12
+Fera Product Reviews App,Shopify apps,575,2026-12
+Blue,Retargeting,571,2026-12
+Softr,Page builders,570,2026-12
+WP Live Visitor Counter,Widgets; WordPress plugins,569,2026-12
+Varbase,CMS,567,2026-12
+UserReport,Issue trackers; Surveys,566,2026-12
+osTicket,Issue trackers,565,2026-12
+Swiftype,Search engines,564,2026-12
+GlassFish,Web servers,562,2026-12
+VuePress,Static site generator,562,2026-12
+EZproxy,Reverse proxies; Web servers,561,2026-12
+PickyStory,Shopify apps,561,2026-12
+ShopWired,Ecommerce,559,2026-12
+Adalyser,Advertising,558,2026-12
+Thefork,Reservations & delivery,557,2026-12
+Aprimo,Digital asset management,553,2026-12
+Yelp Review Badge,Widgets,550,2026-12
+Wiki.js,Documentation,548,2026-12
+Qikify,Shopify apps,547,2026-12
+Autopilot,A/B Testing; Email; Marketing automation,546,2026-12
+OXID eShop Community Edition,Ecommerce,542,2026-12
+OnePage Express,WordPress themes,542,2026-12
+Cybersource,Payment processors,541,2026-12
+Czater,Live chat,540,2026-12
+GoCertify,Widgets,538,2026-12
+Docker,Containers,538,2026-12
+Pepperjam,Affiliate programs,537,2026-12
+Phoenix Site,CMS,537,2026-12
+Twik,Personalisation,537,2026-12
+Virtuagym,CRM,537,2026-12
+TradingView,JavaScript graphics,537,2026-12
+Hireology,Recruitment & staffing,535,2026-12
+Vimeo OTT,Video players,533,2026-12
+ThemeZee Poseidon,WordPress themes,533,2026-12
+Yottaa,A/B Testing; Performance; Tag managers,532,2026-12
+VerifyPass,Personalisation; Widgets,531,2026-12
+Webasyst Shop-Script,Ecommerce,530,2026-12
+In Cart Upsell & Cross-Sell,Shopify apps,528,2026-12
+EasyEngine,Development; Hosting panels,527,2026-12
+Addsearch,Search engines,524,2026-12
+Snipcart,Ecommerce,524,2026-12
+Iamport,Payment processors,522,2026-12
+Yahoo! Ecommerce,Ecommerce,521,2026-12
+Buy with Prime,Miscellaneous,521,2026-12
+Cart.js,JavaScript libraries,520,2026-12
+Theme4Press Evolve,WordPress themes,519,2026-12
+K-Sup,CMS,518,2026-12
+Chatango,Widgets,517,2026-12
+Fortinet FortiGate,Security,514,2026-12
+Bablic,Translation,514,2026-12
+Infogram,Widgets,512,2026-12
+HCL Domino,Web servers,510,2026-12
+Fenicio,Ecommerce,504,2026-12
+Oopy,Page builders,499,2026-12
+Tessitura,CRM,498,2026-12
+TN Express Web,CMS,497,2026-12
+Atlassian Confluence,Wikis,496,2026-12
+OpenUI5,JavaScript frameworks,495,2026-12
+Tachyons,UI frameworks,494,2026-12
+OutTheBoxThemes Panoramic,WordPress themes,494,2026-12
+Flarum,Message boards,494,2026-12
+Darkmode.js,JavaScript libraries,494,2026-12
+Recapture,Cart abandonment,490,2026-12
+Tencent QQ,Live chat,490,2026-12
+ExtendThemes Highlight,WordPress themes,489,2026-12
+Vigbo,CMS,488,2026-12
+PhotoShelter for Brands,Digital asset management,487,2026-12
+Highstock,JavaScript graphics,487,2026-12
+Cryout Creations Parabola,WordPress themes,485,2026-12
+Stencil,Web frameworks,485,2026-12
+Slate,CRM,483,2026-12
+ThimPress Course Review,WordPress plugins,483,2026-12
+Vnda,Ecommerce,482,2026-12
+Tatari,Advertising,482,2026-12
+LiveCanvas,Page builders; WordPress plugins,481,2026-12
+Basic,Security,481,2026-12
+Wikinggruppen,Ecommerce,480,2026-12
+JavaScript Infovis Toolkit,JavaScript graphics,480,2026-12
+aThemes Airi,WordPress themes,479,2026-12
+Bolt CMS,CMS,478,2026-12
+Kotisivukone,CMS,477,2026-12
+Carbon Ads,Advertising,472,2026-12
+The Theme Foundry Make,WordPress themes,470,2026-12
+Ckan,CMS,470,2026-12
+Lucene,Databases,470,2026-12
+Solr,Databases,470,2026-12
+xtCommerce,Ecommerce,469,2026-12
+FullContact,Analytics,467,2026-12
+JBoss Application Server,Web servers,467,2026-12
+Moguta.CMS,CMS; Ecommerce,466,2026-12
+Marketo Forms,Form builders; Widgets,466,2026-12
+Admixer,Advertising,465,2026-12
+basket.js,JavaScript libraries,463,2026-12
+Podigee,Widgets,460,2026-12
+Emotive,Marketing automation,456,2026-12
+Speed Kit,Performance,455,2026-12
+Chekkit,Live chat,454,2026-12
+DoubleVerify,Advertising; Analytics,452,2026-12
+AndersNoren Baskerville,WordPress themes,452,2026-12
+GoJS,JavaScript graphics,452,2026-12
+Pattern by Etsy,Ecommerce,452,2026-12
+Movable Type,CMS,452,2026-12
+Grab Pay Later,Buy now pay later; Payment processors,451,2026-12
+Whatfix,User onboarding,451,2026-12
+Simplébo,CMS,451,2026-12
+Sovrn,Advertising,451,2026-12
+e-Shop Commerce,Ecommerce,450,2026-12
+Globo Also Bought,Shopify apps,449,2026-12
+LiveZilla,Live chat,448,2026-12
+Checkfront,Appointment scheduling; Widgets,448,2026-12
+SmartWeb,Ecommerce,444,2026-12
+Paradox,Recruitment & staffing,443,2026-12
+Stackbit,Page builders,443,2026-12
+Yapla,Fundraising & donations,443,2026-12
+XpressEngine,CMS,442,2026-12
+Canto,Digital asset management,441,2026-12
+Custom Fonts,Font scripts; WordPress plugins,441,2026-12
+ApplicantStack,Recruitment & staffing,437,2026-12
+Intershop,Ecommerce,436,2026-12
+ApostropheCMS,CMS,434,2026-12
+Jitsi,Live chat,434,2026-12
+Theme Freesia ShoppingCart,WordPress themes,433,2026-12
+Gumlet,Performance,432,2026-12
+PyroCMS,CMS,432,2026-12
+W3Counter,Analytics,431,2026-12
+ZK,Web frameworks,431,2026-12
+Omise,Payment processors,427,2026-12
+Estore Shopserve,Ecommerce,427,2026-12
+VDX.tv,Advertising,426,2026-12
+Cryout Creations Mantra,WordPress themes,420,2026-12
+SiteManager,CMS,418,2026-12
+Oracle Infinity,Analytics,416,2026-12
+PWA Studio,Ecommerce frontends,414,2026-12
+Twitter Flight,JavaScript frameworks,413,2026-12
+Canva,Page builders,413,2026-12
+Kustomer,CRM; Live chat,411,2026-12
+FameThemes Screenr,WordPress themes,410,2026-12
+SkyCMS by Netkoncept,CMS,410,2026-12
+ThemeGrill Radiate,WordPress themes,409,2026-12
+Pico CSS,UI frameworks,409,2026-12
+Jobvite,Recruitment & staffing,409,2026-12
+DailyKarma,Widgets,408,2026-12
+Theme Vision Agama,WordPress themes,408,2026-12
+AntV G2,JavaScript graphics,408,2026-12
+Tiki Wiki CMS Groupware,Blogs; CMS; Issue trackers; Message boards; Wikis,405,2026-12
+Sprig,Analytics; Surveys,403,2026-12
+CareCart,Cart abandonment; Shopify apps,401,2026-12
+Kevel,Advertising,401,2026-12
+Callbell,Live chat,399,2026-12
+Vonage Video API,Livestreaming,399,2026-12
+Candid Themes Fairy,WordPress themes,399,2026-12
+yellow.ai,Live chat,399,2026-12
+Craftum,Page builders,399,2026-12
+Mopinion,Issue trackers,397,2026-12
+SmtpJS,Email,397,2026-12
+GrowingIO,Analytics,396,2026-12
+Snoobi,Analytics,394,2026-12
+DropInBlog,Blogs,394,2026-12
+Greenhouse,Recruitment & staffing,394,2026-12
+Eleventy,Static site generator,392,2026-12
+Sharethrough,Advertising,390,2026-12
+Bigin,CRM,389,2026-12
+WebFactory Under Construction,WordPress plugins,388,2026-12
+Interact,Widgets,387,2026-12
+Supabase,Development,386,2026-12
+ExtendThemes EmpowerWP,WordPress themes,386,2026-12
+Paysafe,Payment processors,385,2026-12
+Meilisearch,Search engines,384,2026-12
+Mastodon,Message boards,383,2026-12
+Rockerbox,Marketing automation,380,2026-12
+Optimove,Customer data platform,379,2026-12
+MTCaptcha,Security,378,2026-12
+Ackee,Analytics,378,2026-12
+Omny Studio,Widgets,378,2026-12
+Qualaroo,Surveys,377,2026-12
+Thrive Comments,WordPress plugins,377,2026-12
+Webtrends,Analytics,376,2026-12
+ThemeGrill eStore,WordPress themes,376,2026-12
+Newspack,WordPress plugins,375,2026-12
+Nosto Visual UGC,Content curation,375,2026-12
+Colorlib Travelify,WordPress themes,375,2026-12
+SpiceThemes SpicePress,WordPress themes,374,2026-12
+Loja Virtual,Ecommerce,372,2026-12
+petite-vue,Miscellaneous,372,2026-12
+ThimPress Course Wishlist,WordPress plugins,372,2026-12
+iThemes Security,Security; WordPress plugins,371,2026-12
+Acquire Live Chat,Live chat,370,2026-12
+AndersNoren Lovecraft,WordPress themes,369,2026-12
+Absorb,LMS,369,2026-12
+Flying Images,WordPress plugins,368,2026-12
+SDL Tridion,CMS,367,2026-12
+webEdition,CMS,364,2026-12
+BookStack,Documentation,363,2026-12
+aThemes Astrid,WordPress themes,363,2026-12
+Aniview Video Ad Player,Video players,362,2026-12
+Tail,Customer data platform,360,2026-12
+Azko CMS,CMS,360,2026-12
+BerqWP,Performance; WordPress plugins,359,2026-12
+Tumblr,Blogs,357,2026-12
+SiteGuard WP Plugin,Security; WordPress plugins,357,2026-12
+Freespee,Analytics,356,2026-12
+TDesign,UI frameworks,354,2026-12
+UserVoice,Issue trackers; Surveys,353,2026-12
+Zenfolio,Photo galleries,353,2026-12
+Redmine,Issue trackers,352,2026-12
+Friendbuy,Referral marketing,351,2026-12
+Setmore,Appointment scheduling; Widgets,350,2026-12
+Glassix,Live chat,347,2026-12
+MadCap Software,Content curation,346,2026-12
+Newspack by Automattic,Hosting,345,2026-12
+Live Story,CMS,345,2026-12
+Web Stories,Widgets,345,2026-12
+Userpilot,Customer data platform; User onboarding,344,2026-12
+Themegraphy Graphy,WordPress themes,344,2026-12
+Kasada,Security,341,2026-12
+TwicPics,CDN; JavaScript libraries,340,2026-12
+Grin,Marketing automation,336,2026-12
+eClass,CMS,336,2026-12
+Pixlee TurnTo,Content curation,335,2026-12
+Catch Themes Catch Box,WordPress themes,332,2026-12
+Storeden,Ecommerce,331,2026-12
+Onfido,Authentication; Security,330,2026-12
+Tiledesk,Live chat,329,2026-12
+ImageEngine,CDN; Performance,328,2026-12
+daisyUI,UI frameworks,327,2026-12
+GetSocial,Analytics; Authentication,326,2026-12
+ThemeGrill Cenote,WordPress themes,324,2026-12
+Searchspring,Search engines,324,2026-12
+ExtendThemes Materialis,WordPress themes,323,2026-12
+Click & Pledge,Fundraising & donations,323,2026-12
+Rumble,Video players,323,2026-12
+SUSE,Operating systems,322,2026-12
+OneCause,Fundraising & donations,321,2026-12
+Lua,Programming languages,320,2026-12
+Leaseweb,Hosting; IaaS,319,2026-12
+ShopiMind,Marketing automation,319,2026-12
+Instapage,A/B Testing; Analytics; Page builders,318,2026-12
+ReferralCandy,Loyalty & rewards; Referral marketing,318,2026-12
+VWO Engage,Marketing automation,317,2026-12
+Wake,Ecommerce,315,2026-12
+VirtualSpirits,Live chat,315,2026-12
+Talkable,A/B Testing; Loyalty & rewards; Referral marketing,314,2026-12
+Sirvoy,Appointment scheduling,314,2026-12
+Colorlib Activello,WordPress themes,313,2026-12
+Jilt App,Cart abandonment; Shopify apps,311,2026-12
+Oracle Moat Measurement,Analytics,311,2026-12
+Blueshift,Analytics,310,2026-12
+Quick.CMS,CMS,310,2026-12
+RockRMS,Blogs; CMS; Marketing automation,309,2026-12
+Vue Storefront,Ecommerce frontends,309,2026-12
+HCL Digital Experience,CMS,309,2026-12
+ThemeZee Wellington,WordPress themes,308,2026-12
+GivingFuel,Fundraising & donations,308,2026-12
+ImpressPages,CMS,307,2026-12
+Countly,Analytics,306,2026-12
+LiveSession,Analytics,306,2026-12
+Yelp Reservations,Reservations & delivery,306,2026-12
+HulkApps GDPR/CCPA Compliance Manager,Cookie compliance; Shopify apps,305,2026-12
+Recart,Cart abandonment,305,2026-12
+Ordergroove,Payment processors,303,2026-12
+Theme Freesia Edge,WordPress themes,303,2026-12
+Pushnami,Marketing automation,303,2026-12
+Ibexa DXP ,CMS,302,2026-12
+Ubiliz,Ecommerce; Widgets,301,2026-12
+ShoppingGives,Widgets,301,2026-12
+PerfectApps Swift,Performance; Shopify apps,299,2026-12
+Order Deadline,Shopify apps,299,2026-12
+Oracle HTTP Server,Web servers,299,2026-12
+Koala,Analytics; CRM,298,2026-12
+PurpleAds,Advertising,296,2026-12
+Ometria,Customer data platform; Marketing automation,295,2026-12
+Trustspot,Reviews,295,2026-12
+Better Stack,Issue trackers,294,2026-12
+OXID eShop,Ecommerce,294,2026-12
+JBoss Web,Web servers,293,2026-12
+Bookero,Appointment scheduling,293,2026-12
+Blue Triangle,RUM; Security,292,2026-12
+Kount,Analytics; Security,292,2026-12
+Webix,JavaScript frameworks,291,2026-12
+Triggerbee,Analytics; Personalisation,290,2026-12
+Tencent Cloud,CDN; PaaS,290,2026-12
+Editor.js,Rich text editors,290,2026-12
+Tebex,Ecommerce,290,2026-12
+Loglib,Analytics,289,2026-12
+Websocket,Miscellaneous,289,2026-12
+WEN Themes Signify Dark,WordPress themes,288,2026-12
+TestFreaks,Reviews,283,2026-12
+Booksy,Appointment scheduling; Widgets,282,2026-12
+Simplero,Marketing automation,282,2026-12
+Bluefish,Editors,281,2026-12
+hoolah,Buy now pay later,278,2026-12
+Smartstore,Ecommerce,277,2026-12
+ElementsKit,WordPress plugins,277,2026-12
+mod_fastcgi,Web server extensions,275,2026-12
+Chamilo,LMS,275,2026-12
+Linx Commerce,Ecommerce,273,2026-12
+shine.js,JavaScript graphics,272,2026-12
+KQS.store,Ecommerce,270,2026-12
+ClickTale,Analytics,270,2026-12
+Transistor.fm,Widgets,270,2026-12
+Simplero Websites,LMS,269,2026-12
+Moneris Payment Gateway,WordPress plugins,269,2026-12
+utterances,Comment systems,269,2026-12
+Vuukle,Comment systems,268,2026-12
+Quick.Cart,Ecommerce,267,2026-12
+Super Builder,Page builders,267,2026-12
+INFOnline,Analytics,267,2026-12
+Funnelish,Page builders,267,2026-12
+imperia CMS,CMS,265,2026-12
+Think Up Themes Minamaze,WordPress themes,265,2026-12
+Cross Pixel,Retargeting,265,2026-12
+Outlook Web App,Webmail,264,2026-12
+Captivate.fm,Widgets,264,2026-12
+iyzico,Payment processors,263,2026-12
+Deliverr,Fulfilment,262,2026-12
+BigCommerce B2B Edition,Ecommerce,262,2026-12
+Envo Storefront,WordPress themes,262,2026-12
+Scoop.it,Content curation,262,2026-12
+PagSeguro,Payment processors,262,2026-12
+Shopify Product Reviews,Reviews; Shopify apps,261,2026-12
+Magewire,Miscellaneous,261,2026-12
+ebisumart,Ecommerce,260,2026-12
+PebblePost,Retargeting,260,2026-12
+Dito,CRM,259,2026-12
+Satori Studio Bento,WordPress themes,259,2026-12
+ZingChart,JavaScript graphics,259,2026-12
+Truepush,Marketing automation,259,2026-12
+Sellingo,Ecommerce,258,2026-12
+Aimtell,Marketing automation,257,2026-12
+Colorlib Illdy,WordPress themes,256,2026-12
+Vidazoo,Advertising,256,2026-12
+Narvar,Returns; Shipping carriers,255,2026-12
+WoowUp,CRM,255,2026-12
+Sendlane,Marketing automation,253,2026-12
+Ellucian CRM Recruit,CRM; Recruitment & staffing,251,2026-12
+Sourcepoint,Cookie compliance,251,2026-12
+Milligram,UI frameworks,249,2026-12
+Blossom Travel,WordPress themes,249,2026-12
+VuFind,Search engines,248,2026-12
+Cart.com,Ecommerce,247,2026-12
+ABP Framework,Web frameworks,247,2026-12
+Visualsoft,Ecommerce,246,2026-12
+Bluecore,Email; Marketing automation,245,2026-12
+VirtueMart,Ecommerce,244,2026-12
+Beyable,Personalisation,243,2026-12
+Adverticum,Advertising,243,2026-12
+ChurnZero,Customer data platform,243,2026-12
+Mura CMS,Blogs; CMS,241,2026-12
+eSSENTIAL Accessibility,Accessibility,240,2026-12
+Errorception,Analytics,239,2026-12
+Wishlist King,Shopify apps,237,2026-12
+Hackle,A/B Testing; Analytics; CRM; Feature management; Marketing automation,235,2026-12
+CoreMedia Content Cloud,CMS; Digital asset management,235,2026-12
+Contenido,CMS,235,2026-12
+Flits,Shopify apps,234,2026-12
+SaleCycle,Personalisation,234,2026-12
+Mobify,Ecommerce; Mobile frameworks,233,2026-12
+Raisely,Fundraising & donations,233,2026-12
+Theme Horse Attitude,WordPress themes,233,2026-12
+Convertcart,Marketing automation,232,2026-12
+Hypervisual Page Builder,Page builders; Shopify apps,231,2026-12
+TableBooker,Reservations & delivery,231,2026-12
+Upfluence,Affiliate programs,230,2026-12
+Extole,Loyalty & rewards; Referral marketing,229,2026-12
+AndersNoren Fukasawa,WordPress themes,229,2026-12
+InstantCMS,CMS,228,2026-12
+PushEngage,Marketing automation,228,2026-12
+Easy Orders,Ecommerce,228,2026-12
+mod_python,Web server extensions,227,2026-12
+WorldPay,Payment processors,225,2026-12
+Envo eCommerce,WordPress themes,221,2026-12
+Enigma,WordPress themes,220,2026-12
+IPinfo,Geolocation,219,2026-12
+Brandfolder,Digital asset management,219,2026-12
+Thimatic,Reviews; Shopify apps,218,2026-12
+Sylius,Ecommerce,218,2026-12
+Contlo,Marketing automation; Reviews,217,2026-12
+Jalios,CMS,217,2026-12
+GPT AI Power,WordPress plugins,217,2026-12
+Shelf,Web server extensions,216,2026-12
+Kartra,Marketing automation,214,2026-12
+Gridsome,Static site generator,213,2026-12
+Themeansar Newsberg,WordPress themes,213,2026-12
+OXID eShop Enterprise Edition,Ecommerce; PaaS,211,2026-12
+GOV.UK Template,UI frameworks,211,2026-12
+Themes4Wp Bulk,WordPress themes,211,2026-12
+EraofEcom WinAds,Shopify apps,210,2026-12
+NodeBB,Message boards,209,2026-12
+Mage-OS,CMS; Ecommerce,208,2026-12
+Ametys,CMS,208,2026-12
+Happy Returns,Returns,207,2026-12
+Xtremepush,Marketing automation,207,2026-12
+Kirki Customizer Framework,WordPress plugins,207,2026-12
+SpurIT Recurring Payments App,Payment processors; Shopify apps,206,2026-12
+Babylon.js,JavaScript graphics,206,2026-12
+LimeChat,Live chat,205,2026-12
+CSSIgniter Olsen Light,WordPress themes,204,2026-12
+Miva,Ecommerce,203,2026-12
+Rickshaw,JavaScript graphics,203,2026-12
+Rocket.Chat,Live chat,202,2026-12
+Timify,Appointment scheduling,202,2026-12
+Visx,JavaScript graphics,202,2026-12
+Doppler Forms,WordPress plugins,201,2026-12
+FAST ESP,Search engines,201,2026-12
+CubeCart,Ecommerce,200,2026-12
+SpurIT Partial Payments App,Payment processors; Shopify apps,199,2026-12
+Accessibly,Accessibility,199,2026-12
+Blackbaud CRM,Fundraising & donations,199,2026-12
+Liberapay,Payment processors,199,2026-12
+Fork CMS,CMS,198,2026-12
+Pterodactyl Panel,Hosting panels,198,2026-12
+TornadoServer,Web servers,198,2026-12
+OpenNemas,CMS,197,2026-12
+inSided,Customer data platform,197,2026-12
+ReDoc,Documentation,196,2026-12
+Acquire Cobrowse,Livestreaming; Miscellaneous,195,2026-12
+Paidy,Buy now pay later; Payment processors,195,2026-12
+MetroUI,UI frameworks,195,2026-12
+Algolia DocSearch,Widgets,195,2026-12
+PeerTube,Message boards,194,2026-12
+DoubleClick Floodlight,Advertising,194,2026-12
+Hansel,User onboarding,194,2026-12
+StoryStream,Content curation,194,2026-12
+Skilljar,LMS,194,2026-12
+@sulu/web,JavaScript libraries,193,2026-12
+ef.js,JavaScript frameworks,193,2026-12
+Twenty Twenty-Three,WordPress themes,193,2026-12
+Uptrends,Issue trackers; RUM,192,2026-12
+The Church Co,Page builders,192,2026-12
+BookVisit,Appointment scheduling,192,2026-12
+Typecho,Blogs,192,2026-12
+Trbo,A/B Testing; Personalisation,191,2026-12
+Product Personalizer,Personalisation; Shopify apps,191,2026-12
+Robin,Ecommerce,191,2026-12
+Web2py,Web frameworks,191,2026-12
+k-eCommerce,Ecommerce,190,2026-12
+Freshop,Ecommerce,190,2026-12
+Yieldify,Personalisation,190,2026-12
+Clarip,Cookie compliance,189,2026-12
+ExpertRec,Search engines,187,2026-12
+Sapper,Web frameworks,187,2026-12
+Buildertrend,Miscellaneous,186,2026-12
+Synology DiskStation,Network storage,183,2026-12
+Docsify,Documentation,183,2026-12
+Beam OutSell,Shopify apps,182,2026-12
+Nextra,Static site generator,182,2026-12
+Zend,Web servers,182,2026-12
+Actito,Marketing automation; Personalisation,181,2026-12
+Webriti Busiprof,WordPress themes,178,2026-12
+Shoppub,Ecommerce,177,2026-12
+Phoenix,Web frameworks,177,2026-12
+Magixite,Accessibility,177,2026-12
+Letro,Content curation; Reviews,176,2026-12
+Acquia Cloud Platform CDN,CDN,176,2026-12
+AWS WAF Captcha,Security,176,2026-12
+Microsoft Excel,Editors,176,2026-12
+Picreel,Retargeting; Widgets,175,2026-12
+aThemes Moesia,WordPress themes,175,2026-12
+AntiBot.Cloud,Security,175,2026-12
+JobAdder,Recruitment & staffing,175,2026-12
+FinanceAds,Affiliate programs,174,2026-12
+JANet,Affiliate programs,173,2026-12
+Kibo Personalization,A/B Testing; Personalisation,172,2026-12
+ShipTection,Shopify apps,172,2026-12
+HelpDocs,Documentation,172,2026-12
+Tiktak Pro,Ecommerce,172,2026-12
+Macaron,Web frameworks,171,2026-12
+Web Shop Manager,Ecommerce,170,2026-12
+Rosti,Hosting,170,2026-12
+Kohana,Web frameworks,169,2026-12
+Chevereto,Miscellaneous; Photo galleries,168,2026-12
+Thrive Apprentice,LMS; WordPress plugins,168,2026-12
+KISSmetrics,Analytics,168,2026-12
+Clarity,UI frameworks,168,2026-12
+CiviCRM plugins,WordPress plugins,168,2026-12
+Accesso,Appointment scheduling; Ecommerce,167,2026-12
+LiveStreet CMS,CMS,167,2026-12
+IBM DataPower,Reverse proxies,167,2026-12
+Envo Shop,WordPress themes,167,2026-12
+Grafana,Analytics,167,2026-12
+Storybook,Development; UI frameworks,166,2026-12
+Convertr,Ecommerce,166,2026-12
+AdRecover,Advertising,166,2026-12
+ButterCMS,CMS,165,2026-12
+Nacelle,Ecommerce,165,2026-12
+Quintype,CMS,164,2026-12
+Pagar.me,Payment processors,164,2026-12
+Chameleon,User onboarding,164,2026-12
+IntenseDebate,Comment systems,164,2026-12
+Jadu,CMS,163,2026-12
+ShoppingFeeder,Miscellaneous,163,2026-12
+Piwigo,Photo galleries,163,2026-12
+TableCheck,Reservations & delivery,163,2026-12
+ReadAloud,Widgets,163,2026-12
+PubTech,Cookie compliance,162,2026-12
+PlatformOS,CMS; PaaS,161,2026-12
+Oracle Commerce Cloud,Ecommerce,161,2026-12
+Azion,CDN,160,2026-12
+ClickHeat,Analytics,159,2026-12
+CDN77,CDN,159,2026-12
+Firepush,Marketing automation; Shopify apps,158,2026-12
+Ruby Receptionists,Widgets,158,2026-12
+MAJIN,Marketing automation,158,2026-12
+PowerSchool,LMS,158,2026-12
+Cloudrexx,CMS,157,2026-12
+Glassbox,Analytics,156,2026-12
+Mention Me,Referral marketing,156,2026-12
+GrapesJS,Page builders; Web frameworks,155,2026-12
+Acoustic Experience Analytics,Analytics,153,2026-12
+Bookingkit,Appointment scheduling; Widgets,153,2026-12
+Convertri,Page builders,150,2026-12
+AfterShip,Fulfilment,150,2026-12
+Hashnode,Blogs,150,2026-12
+Occasion,Appointment scheduling,150,2026-12
+CMSimple,CMS,149,2026-12
+sIFR,Font scripts,149,2026-12
+MyOnlineStore,Ecommerce,148,2026-12
+Catch Themes Fotografie,WordPress themes,148,2026-12
+Pushpay,Fundraising & donations,148,2026-12
+Simon,Customer data platform,147,2026-12
+Metrilo,Analytics; Email,146,2026-12
+Visa Checkout,Payment processors,145,2026-12
+Shuttle,CMS,144,2026-12
+Homestead,Page builders,144,2026-12
+HappyFox Live Chat,Live chat,144,2026-12
+SheerID,Miscellaneous,144,2026-12
+GoDaddy Uptown Style,WordPress themes,143,2026-12
+Mojolicious,Web frameworks,143,2026-12
+Sharetribe,Ecommerce,143,2026-12
+JUST,Payment processors,142,2026-12
+Imweb,Ecommerce,142,2026-12
+SolidJS,JavaScript frameworks,141,2026-12
+Viral Loops,Referral marketing,140,2026-12
+Norton Shopping Guarantee,Security,140,2026-12
+Funraise,Fundraising & donations,140,2026-12
+True Fit,Personalisation,140,2026-12
+Centra,Ecommerce,140,2026-12
+ChannelAdvisor,Analytics; Marketing automation,139,2026-12
+Yandex.Messenger,Live chat; Widgets,139,2026-12
+Allyable,Accessibility,139,2026-12
+Sana Commerce,Ecommerce,139,2026-12
+LiveRamp DPM,Advertising,139,2026-12
+Open AdStream,Advertising,138,2026-12
+Social9,Widgets,138,2026-12
+WysiBB,Rich text editors,138,2026-12
+THRON,Digital asset management,138,2026-12
+AdBridg,Advertising,137,2026-12
+Appointy,Appointment scheduling,137,2026-12
+Adloox,Advertising,137,2026-12
+NEO - Omnichannel Commerce Platform,Ecommerce,136,2026-12
+GrocerKey,Ecommerce,136,2026-12
+InMoment,Analytics; Surveys,135,2026-12
+Attraqt,Personalisation; Search engines,135,2026-12
+Smartstore Page Builder,CMS,135,2026-12
+GoAnywhere,Miscellaneous,135,2026-12
+Acquia Site Studio,Page builders,134,2026-12
+Shiny,Web frameworks,134,2026-12
+Addi,Buy now pay later,134,2026-12
+Planet,Feed readers,133,2026-12
+Asciinema,Video players,133,2026-12
+Sortable,Advertising,132,2026-12
+SteelHouse,Retargeting,132,2026-12
+StorifyMe,Widgets,131,2026-12
+Siteglide,CMS; CRM,130,2026-12
+Antsomi CDP 365,Customer data platform,130,2026-12
+Paymenter,CMS; Ecommerce,129,2026-12
+SpotX,Advertising,129,2026-12
+TwistedWeb,Web servers,129,2026-12
+Sizebay,Personalisation,129,2026-12
+Fasterize,Performance,128,2026-12
+FirstImpression.io,Advertising,128,2026-12
+Atatus,Issue trackers; RUM,127,2026-12
+GLPI,CRM; Web frameworks,127,2026-12
+Vanilla,Message boards,127,2026-12
+WayForPay,Payment processors,127,2026-12
+SalesReps.io,Analytics,126,2026-12
+SiteVibes,Analytics,126,2026-12
+Auryc,Analytics,126,2026-12
+Nestify,Hosting,126,2026-12
+Bold Chat,Live chat,126,2026-12
+Fastspring,Ecommerce,126,2026-12
+ThriveCart,Ecommerce,126,2026-12
+Mulberry,Widgets,125,2026-12
+GoDaddy Escapade,WordPress themes,125,2026-12
+mod_rails,Web server extensions,125,2026-12
+Schedule Engine,Live chat,124,2026-12
+mod_rack,Web server extensions,124,2026-12
+e107,CMS,123,2026-12
+Assertive Yield,Advertising,123,2026-12
+qiankun,JavaScript libraries,123,2026-12
+Conviva,Livestreaming; Video players,122,2026-12
+42stores,Ecommerce,122,2026-12
+Chimpmatic,WordPress plugins,122,2026-12
+Elcom,CMS,121,2026-12
+Ambassador,Referral marketing,121,2026-12
+Periodic,Appointment scheduling,121,2026-12
+Freshteam,Recruitment & staffing,121,2026-12
+Question2Answer,Comment systems,121,2026-12
+Babylist,Widgets,121,2026-12
+Pretty Damn Quick,A/B Testing; Shopify apps,120,2026-12
+Regiondo,Appointment scheduling; Widgets,120,2026-12
+AndersNoren Hitchcock,WordPress themes,120,2026-12
+SimpleHTTP,Web servers,120,2026-12
+Perfex CRM,CRM,120,2026-12
+Instamojo,Payment processors,120,2026-12
+Spryker,Ecommerce; PaaS,119,2026-12
+Congressus,CMS,119,2026-12
+Vev,Page builders,118,2026-12
+Classy,Fundraising & donations,117,2026-12
+Zinrelo,Loyalty & rewards,117,2026-12
+MochiKit,JavaScript libraries,117,2026-12
+Unicorn Platform,CMS; Page builders,116,2026-12
+Elm,JavaScript frameworks; Programming languages,116,2026-12
+PHPFusion,CMS,116,2026-12
+Affiliate Future,Affiliate programs,116,2026-12
+OXID eShop Professional Edition,Ecommerce,116,2026-12
+Aklamio,Referral marketing,116,2026-12
+Mono,Web frameworks,116,2026-12
+Insightly CRM,CRM,116,2026-12
+Celum,Digital asset management,115,2026-12
+Vendre,Ecommerce,114,2026-12
+Apereo CAS,Authentication,114,2026-12
+CoconutSoftware,Appointment scheduling; Widgets,113,2026-12
+Apisearch,Search engines,113,2026-12
+GoDaddy Lyrical,WordPress themes,112,2026-12
+Pulse Secure,Remote access,112,2026-12
+Geo Targetly,Geolocation,111,2026-12
+PlentyONE Shop,Ecommerce,111,2026-12
+Coin Currency Converter,Shopify apps,110,2026-12
+Shopaholic,Ecommerce,110,2026-12
+CherryPy,Web servers,109,2026-12
+Zipify OCU,Shopify apps,109,2026-12
+NextUI,UI frameworks,109,2026-12
+Shopify Chat,Live chat; Shopify apps,108,2026-12
+Scissor Themes Writee,WordPress themes,108,2026-12
+Contensis,CMS,107,2026-12
+PubLive,CMS,107,2026-12
+Clearbit Reveal,Analytics,107,2026-12
+Gatsby Cloud Image CDN,CDN,107,2026-12
+Sitecore Engagement Cloud,Customer data platform,106,2026-12
+Coppermine,Photo galleries,106,2026-12
+Avada AVASHIP,Shopify apps,105,2026-12
+Scully,Static site generator,105,2026-12
+OrderYOYO,Ecommerce,105,2026-12
+AfterBuy,Ecommerce,104,2026-12
+Resin,Web servers,104,2026-12
+Vtiger,CRM,104,2026-12
+Gitea,Development,104,2026-12
+Tiiny Host,PaaS,104,2026-12
+PinnacleCart,Ecommerce,103,2026-12
+Websale,Ecommerce,102,2026-12
+Layers,Search engines,102,2026-12
+Recite Me,Accessibility,101,2026-12
+Kooboo CMS,CMS,101,2026-12
+Catch,Payment processors,101,2026-12
+Totango,Customer data platform,100,2026-12
+Booxi,Appointment scheduling,100,2026-12
+Scorpion,CMS,100,2026-12
+Salsify,Digital asset management,100,2026-12
+Really Simple CAPTCHA,WordPress plugins,100,2026-12
+aThemes Hiero,WordPress themes,99,2026-12
+Hono,Web frameworks,99,2026-12
+Clockwork,Development,98,2026-12
+Haptik,Live chat,97,2026-12
+CacheFly,CDN,97,2026-12
+Scrivito,CMS,97,2026-12
+Totara,LMS,97,2026-12
+Theme Freesia Photograph,WordPress themes,97,2026-12
+Twikoo,Comment systems,97,2026-12
+BySide,Marketing automation; Personalisation,96,2026-12
+Iluria,Ecommerce; IaaS,96,2026-12
+Rezgo,Appointment scheduling; Widgets,96,2026-12
+Vue2-animate,Miscellaneous,96,2026-12
+ocStore,Ecommerce,96,2026-12
+RevJet,Advertising,96,2026-12
+Lithium,CMS,96,2026-12
+Dianomi,Advertising,96,2026-12
+Acquia Personalization,Analytics; Personalisation,95,2026-12
+Nexcess,Hosting; PaaS,95,2026-12
+Lootly,Loyalty & rewards; Referral marketing,95,2026-12
+Parttrap ONE,Ecommerce,95,2026-12
+RichRelevance,Personalisation,95,2026-12
+Potions,Personalisation,94,2026-12
+Visual Quiz Builder,Shopify apps,94,2026-12
+PCRecruiter,Recruitment & staffing,94,2026-12
+Bolt Payments,Payment processors,94,2026-12
+Ebasnet,CMS,94,2026-12
+Lexity,Analytics,94,2026-12
+Hostmeapp,Appointment scheduling; Reservations & delivery,93,2026-12
+Jetshop,Ecommerce,93,2026-12
+PersonaClick,Personalisation,93,2026-12
+Daily Deals,Widgets,93,2026-12
+Raptor,Personalisation,93,2026-12
+Oracle Application Server,Web servers,93,2026-12
+TomTom Maps,Maps,93,2026-12
+jQTouch,Mobile frameworks,93,2026-12
+Django CMS,CMS,93,2026-12
+Instabot,Analytics; Live chat; Marketing automation; User onboarding; Widgets,92,2026-12
+Navidium Shipping Protection,Widgets,92,2026-12
+DomainFactory,Hosting,92,2026-12
+SiteEdit,CMS,92,2026-12
+Shopcada,Ecommerce,91,2026-12
+Audiohook,Advertising,91,2026-12
+Square,Payment processors,91,2026-12
+DM Polopoly,CMS,91,2026-12
+Vue.ai,Personalisation,91,2026-12
+Analysys Ark,Analytics,91,2026-12
+Halo,Blogs; CMS,90,2026-12
+LocomotiveCMS,CMS,90,2026-12
+Daphne,Web servers,90,2026-12
+Frosmo,A/B Testing; Marketing automation,89,2026-12
+Clinch,Personalisation,89,2026-12
+KMK,Ecommerce,89,2026-12
+MDUI,UI frameworks,89,2026-12
+Affilo,Affiliate programs; Shopify apps,88,2026-12
+Fanplayr,Personalisation,88,2026-12
+ChatStack,Live chat,88,2026-12
+Business Catalyst,CMS,88,2026-12
+IPFS,Network storage,88,2026-12
+SobiPro,Miscellaneous,88,2026-12
+DedeCMS,CMS,88,2026-12
+PhotoShelter,CMS; Ecommerce,87,2026-12
+Boats Group,Page builders,87,2026-12
+Twenty Twenty-Two,WordPress themes,87,2026-12
+CloudSuite,Ecommerce,86,2026-12
+RebelMouse,CMS,86,2026-12
+LoginRadius,Authentication,86,2026-12
+Crocoblock JetElements,WordPress plugins,86,2026-12
+ShipStation,Shipping carriers,86,2026-12
+Cwicly,WordPress plugins,86,2026-12
+Qstomizer,Personalisation,85,2026-12
+Hostens,Hosting,85,2026-12
+Waveform,Widgets,85,2026-12
+Splitbee,Analytics,84,2026-12
+Obviyo,Personalisation; Shopify apps,83,2026-12
+Oracle Maxymiser,A/B Testing; Personalisation,83,2026-12
+novomind iSHOP,Ecommerce,83,2026-12
+ContentStudio,Content curation,83,2026-12
+OpenElement,CMS,83,2026-12
+Pico,CRM,83,2026-12
+Tencent Analytics (腾讯分析),Analytics,83,2026-12
+Edgemesh,Performance,82,2026-12
+CJDropshipping app,Shopify apps,82,2026-12
+OpenBSD httpd,Web servers,81,2026-12
+Libravatar,Miscellaneous,81,2026-12
+Duel,Affiliate programs,80,2026-12
+Perzonalization,Personalisation,80,2026-12
+Squadata,Retargeting,80,2026-12
+Hypercorn,Web servers,80,2026-12
+ApexPages,Page builders,80,2026-12
+YouCam Makeup,Augmented reality,80,2026-12
+BSmart,Ecommerce,79,2026-12
+Shoporama,Ecommerce,79,2026-12
+Guestonline,Reservations & delivery,79,2026-12
+Viqeo,Video players,79,2026-12
+Doxygen,Documentation,79,2026-12
+Spin-a-Sale,Shopify apps; Widgets,78,2026-12
+Zmags Creator,Digital asset management,77,2026-12
+Service Management Group,Surveys,77,2026-12
+Adally,Accessibility,77,2026-12
+SAP,CRM,77,2026-12
+DocFX,Documentation,77,2026-12
+Blueknow,Personalisation,76,2026-12
+Adyen,Payment processors,76,2026-12
+Fastcommerce,Ecommerce,76,2026-12
+Resengo,Reservations & delivery,76,2026-12
+AngularDart,Web frameworks,76,2026-12
+uPlot,JavaScript graphics,76,2026-12
+PayJustNow,Buy now pay later,76,2026-12
+Plasmic,Page builders,75,2026-12
+Microsoft Dynamics 365 Commerce,Ecommerce,75,2026-12
+Legal Monster,Cookie compliance,75,2026-12
+Dotdigital Chat,Live chat,74,2026-12
+Misskey,Message boards,74,2026-12
+GroupBy,Search engines,74,2026-12
+Acquia Campaign Factory,Marketing automation,74,2026-12
+Bonfire,Web frameworks,74,2026-12
+Image Relay,Digital asset management,74,2026-12
+NexusPHP,CMS,74,2026-12
+Asciidoctor,Documentation,74,2026-12
+TalksMedia,Advertising,73,2026-12
+otrs,Issue trackers,73,2026-12
+OpinionLab,Surveys,73,2026-12
+KlickPages,Marketing automation; Page builders,72,2026-12
+Textpattern CMS,CMS,72,2026-12
+Ubercart,Ecommerce,72,2026-12
+Mailman,Email,72,2026-12
+Yoast Duplicate Post,WordPress plugins,72,2026-12
+Q4 Cookie Monster,Cookie compliance; Widgets,71,2026-12
+Oracle Recommendations On Demand,Analytics,71,2026-12
+Jivox,Personalisation,71,2026-12
+Expivi,Augmented reality,71,2026-12
+Frontity,JavaScript frameworks; Web frameworks,70,2026-12
+Relewise,Personalisation,70,2026-12
+MDS Brand,CRM,70,2026-12
+TrueCommerce,Ecommerce,70,2026-12
+2B Advice,Cookie compliance,70,2026-12
+Globo Color Swatch,Shopify apps,70,2026-12
+Statuspal,Issue trackers,70,2026-12
+Coinbase Commerce,Payment processors,70,2026-12
+LogiCommerce,Ecommerce,69,2026-12
+Easy Hide PayPal,Shopify apps,69,2026-12
+FraudLabs Pro,Security,69,2026-12
+Doppler for WooCommerce,WordPress plugins,68,2026-12
+Boba.js,JavaScript libraries,68,2026-12
+Yahoo! Tag Manager,Tag managers,68,2026-12
+Orckestra,Ecommerce,68,2026-12
+CopyPoison,Miscellaneous,68,2026-12
+Amiro.CMS,CMS,67,2026-12
+Reevoo,Reviews,67,2026-12
+Split,A/B Testing; Feature management,66,2026-12
+Suiteshare,Live chat,66,2026-12
+Narrativ,Affiliate programs,66,2026-12
+CitrusPay,Payment processors,66,2026-12
+Eveve,Appointment scheduling; Widgets,66,2026-12
+Yahoo! Web Analytics,Analytics,66,2026-12
+uLogin,Authentication,65,2026-12
+h5ai,Miscellaneous,65,2026-12
+Reddit,Message boards,65,2026-12
+VKUI,UI frameworks,64,2026-12
+MakeShopKorea,Ecommerce,64,2026-12
+Wordfence,Security; WordPress plugins,63,2026-12
+Acquia Content Hub,Miscellaneous,63,2026-12
+Retype,Static site generator,63,2026-12
+Storeino,Ecommerce,63,2026-12
+WineDirect,Ecommerce,62,2026-12
+RevLifter,Personalisation,62,2026-12
+Verloop,Live chat,62,2026-12
+Sakai,LMS,62,2026-12
+Passage,Authentication,62,2026-12
+Isso,Comment systems,62,2026-12
+Support Hero,Documentation; Issue trackers,61,2026-12
+Xanario,Ecommerce,61,2026-12
+git,Development,61,2026-12
+Bookatable,Reservations & delivery,61,2026-12
+Sencha Touch,JavaScript frameworks; Mobile frameworks,60,2026-12
+SPDY,Miscellaneous,60,2026-12
+Starlet,Web servers,60,2026-12
+BookDinners,Reservations & delivery,60,2026-12
+Bynder,Digital asset management,60,2026-12
+Findify,Personalisation; Search engines,59,2026-12
+Zanox,Advertising,59,2026-12
+SocialJuice,Reviews; Widgets,58,2026-12
+Loop54,Personalisation; Search engines,58,2026-12
+GEOvendas,Ecommerce,58,2026-12
+IBM HTTP Server,Web servers,58,2026-12
+SellersCommerce,Ecommerce,58,2026-12
+Blesta,Ecommerce,58,2026-12
+Zeabur,PaaS,58,2026-12
+Kibo Commerce,Ecommerce,57,2026-12
+Kicksite,CRM,57,2026-12
+ArvanCloud,CDN,57,2026-12
+DeskPro,CMS; CRM,56,2026-12
+Comeet,Recruitment & staffing; Widgets,56,2026-12
+GrandNode,Ecommerce,56,2026-12
+Spree,Ecommerce,56,2026-12
+TRISOshop,Ecommerce,56,2026-12
+Payflex,Buy now pay later; Payment processors,55,2026-12
+uKnowva,CMS; DMS; Message boards,55,2026-12
+PeerBoard,Message boards,55,2026-12
+Blitz.js,Web frameworks,55,2026-12
+GOV.UK Toolkit,UI frameworks,55,2026-12
+Menufy Online Ordering,Reservations & delivery,55,2026-12
+Selless,Ecommerce,55,2026-12
+JAlbum,Photo galleries,55,2026-12
+FurnitureDealer,Ecommerce,54,2026-12
+MaxSite CMS,CMS,54,2026-12
+Hund.io,Issue trackers,54,2026-12
+WebGUI,CMS,53,2026-12
+PayFast,Payment processors,53,2026-12
+eDokan,Ecommerce,53,2026-12
+ModiFace,Augmented reality,53,2026-12
+Salesnauts,Ecommerce,52,2026-12
+Caast.tv,Widgets,52,2026-12
+Wheelio,Widgets,52,2026-12
+Obsidian Publish,Documentation,52,2026-12
+Pelican,Static site generator,52,2026-12
+phpwind,CMS; Message boards,51,2026-12
+H2O,Web servers,51,2026-12
+ScandiPWA,Ecommerce frontends,51,2026-12
+Quicq,Performance,51,2026-12
+Nift,Loyalty & rewards,51,2026-12
+E-Com Plus,Ecommerce frontends,51,2026-12
+GetSimple CMS,CMS,51,2026-12
+RedwoodJS,JavaScript frameworks; Web frameworks,50,2026-12
+Scientific Linux,Operating systems,50,2026-12
+GoStats,Analytics,50,2026-12
+PubGuru,Advertising,50,2026-12
+TakeDrop,Ecommerce,50,2026-12
+Element,Live chat,50,2026-12
+Limit Login Attempts Reloaded,Security; WordPress plugins,50,2026-12
+Cratejoy,CMS; Ecommerce,49,2026-12
+Mint,Analytics,49,2026-12
+Storefront UI,UI frameworks,49,2026-12
+Zozo,Ecommerce,49,2026-12
+Moon,JavaScript frameworks,49,2026-12
+Four,Buy now pay later; Payment processors,48,2026-12
+Amex Express Checkout,Payment processors,48,2026-12
+Project Wonderful,Advertising,48,2026-12
+HHVM,Web servers,48,2026-12
+Directus,CMS,48,2026-12
+Green Valley CMS,CMS,47,2026-12
+UpSolution Zephyr,WordPress themes,47,2026-12
+Pagekit,CMS,47,2026-12
+clickio,Cookie compliance,47,2026-12
+Cosmic,CMS,47,2026-12
+SocialLadder,Marketing automation,46,2026-12
+ownCloud,Miscellaneous,46,2026-12
+XWiki,Wikis,46,2026-12
+Tagboard,Content curation,45,2026-12
+VP-ASP,Ecommerce,45,2026-12
+Swell,Ecommerce,45,2026-12
+Container Media Group,Advertising,45,2026-12
+Buyapowa,Referral marketing,45,2026-12
+WEBrick,Web servers,45,2026-12
+SpurIT Loyalty App,Loyalty & rewards; Referral marketing; Shopify apps,44,2026-12
+Render Better,Performance; Shopify apps,44,2026-12
+ChargeAfter,Buy now pay later; Payment processors,44,2026-12
+AirRobe,Widgets,44,2026-12
+Status.io,Issue trackers,44,2026-12
+OnUniverse,Page builders,44,2026-12
+db-ip,Geolocation,44,2026-12
+Imunify360,Security,44,2026-12
+Proximis Unified Commerce,CMS; Ecommerce,43,2026-12
+Ektron CMS,CMS,43,2026-12
+Verifone 2Checkout,Payment processors,43,2026-12
+Strapi,CMS,43,2026-12
+PayKickStart,Affiliate programs; Widgets,42,2026-12
+TryNow,Buy now pay later,42,2026-12
+Smartling,Translation,42,2026-12
+Neto,Ecommerce,42,2026-12
+InSyncai,Live chat,42,2026-12
+Iterable,Marketing automation,42,2026-12
+eShopCRM,CRM,42,2026-12
+eucookie.eu,Cookie compliance,42,2026-12
+Adobe RoboHelp,Documentation,42,2026-12
+SplitIt,Buy now pay later; Payment processors,41,2026-12
+PHP-Nuke,CMS,41,2026-12
+Aero Commerce,Ecommerce,41,2026-12
+Next Total,Ecommerce,41,2026-12
+Ematic Solutions,Marketing automation,41,2026-12
+uPortal,LMS,41,2026-12
+Raychat,Live chat,41,2026-12
+Piman,Accessibility,41,2026-12
+Frizbit,Marketing automation,40,2026-12
+CoRover,Live chat,40,2026-12
+Doteasy,Hosting,40,2026-12
+Doteasy Website Builder,Page builders,40,2026-12
+StackCommerce,Ecommerce,40,2026-12
+Usizy,Personalisation,40,2026-12
+Ticimax,Ecommerce,40,2026-12
+RaiseDonors,Fundraising & donations,40,2026-12
+Ultimate Bulletin Board,Message boards,40,2026-12
+Admo.tv,Advertising,40,2026-12
+Leanplum,A/B Testing; Marketing automation,39,2026-12
+Sarka-SPIP,CMS,39,2026-12
+Hiawatha,Web servers,39,2026-12
+punBB,Message boards,39,2026-12
+OneStat,Analytics,39,2026-12
+Rollbar,Issue trackers,39,2026-12
+Reserve In-Store,Reservations & delivery; Shopify apps,38,2026-12
+Seers,Cookie compliance,38,2026-12
+Squadded,Widgets,38,2026-12
+SOBI 2,Miscellaneous,38,2026-12
+ThimPress Gradebook,WordPress plugins,38,2026-12
+Crystallize,Ecommerce,38,2026-12
+Epoch,JavaScript graphics,38,2026-12
+Sirge,Analytics; Shopify apps,37,2026-12
+Mokka,Buy now pay later; Payment processors,37,2026-12
+Akilli Ticaret,Ecommerce,37,2026-12
+Loja Mestre,Ecommerce,37,2026-12
+Beans,Loyalty & rewards,37,2026-12
+Claris FileMaker,Databases,37,2026-12
+Raspbian,Operating systems,36,2026-12
+iEXExchanger,CMS,36,2026-12
+AptusShop,Ecommerce,36,2026-12
+Najva,Marketing automation,36,2026-12
+Sellfy,Ecommerce,36,2026-12
+Partial.ly,Buy now pay later; Payment processors,35,2026-12
+Fast Checkout,Ecommerce,35,2026-12
+Chitika,Advertising,35,2026-12
+BiteSpeed,Cart abandonment; Shopify apps,34,2026-12
+Pretty Links,Affiliate programs; WordPress plugins,34,2026-12
+KobiMaster,Ecommerce,34,2026-12
+Levar,Augmented reality,34,2026-12
+Infoset,CRM; Live chat,33,2026-12
+SlickStack,Development; Hosting panels,33,2026-12
+Jahia DX,CMS; Development,33,2026-12
+Wask,Analytics,33,2026-12
+Gallery,Photo galleries,33,2026-12
+total.js,Web frameworks,33,2026-12
+MoinMoin,Wikis,33,2026-12
+Microsoft Publisher,Editors,33,2026-12
+Quanta,Analytics; RUM,32,2026-12
+Nextsale,Marketing automation; Widgets,32,2026-12
+Reelevant,Personalisation,32,2026-12
+Reflektion,Personalisation,32,2026-12
+Vignette,CMS,32,2026-12
+Netdeal,Marketing automation,32,2026-12
+Dancer,Web frameworks,32,2026-12
+StackerHQ,Page builders,32,2026-12
+Gerrit,Development,32,2026-12
+Modified,Ecommerce,32,2026-12
+Worldz,Personalisation; Widgets,31,2026-12
+phpRS,CMS,31,2026-12
+Smartstore biz,Ecommerce,31,2026-12
+LeadChat,CRM,31,2026-12
+Magazord,Ecommerce,31,2026-12
+NewStore,Miscellaneous,31,2026-12
+Octopress,Static site generator,31,2026-12
+Subbly,Ecommerce,31,2026-12
+Vizury,Marketing automation,31,2026-12
+GOV.UK Elements,UI frameworks,31,2026-12
+Facil-iti,Accessibility,31,2026-12
+Lift,Web frameworks,31,2026-12
+Viafoura,Segmentation,31,2026-12
+Yieldlab,Advertising,31,2026-12
+PromoBuilding,Page builders,31,2026-12
+Maptalks,Maps,31,2026-12
+Open-Xchange App Suite,Email; Webmail,30,2026-12
+Bricksite,Page builders,30,2026-12
+EraofEcom MTL,Shopify apps,30,2026-12
+Twitter Analytics,Analytics,30,2026-12
+Tamago,Widgets,30,2026-12
+Cachet,Issue trackers,30,2026-12
+CrownPeak,CMS; Miscellaneous,29,2026-12
+Shoppy,Ecommerce,29,2026-12
+Haskell,Programming languages,29,2026-12
+Trove Recommerce,Ecommerce,29,2026-12
+Enlistly,Shopify apps,29,2026-12
+XGen Ai,Personalisation,29,2026-12
+Tada,Shopify apps,29,2026-12
+Target2Sell,Personalisation,29,2026-12
+SEMrush,Marketing automation,29,2026-12
+Acquia Customer Data Platform,Customer data platform,29,2026-12
+FormBold,Form builders,29,2026-12
+FunnelCockpit,Marketing automation,29,2026-12
+Ocuco FitMix,Augmented reality,29,2026-12
+WebsPlanet,CMS,29,2026-12
+snigel AdConsent,Cookie compliance,29,2026-12
+Yepcomm,Ecommerce,28,2026-12
+Warp,Web servers,28,2026-12
+Go Instore,Livestreaming,28,2026-12
+Web Wiz Forums,Message boards,28,2026-12
+ExtendThemes Calliope,WordPress themes,28,2026-12
+Foswiki,Wikis,28,2026-12
+Vectary,Augmented reality,28,2026-12
+StimulusReflex,Web frameworks,28,2026-12
+Syte,Personalisation; Search engines,27,2026-12
+ShortPixel Image Optimizer,Performance; WordPress plugins,27,2026-12
+Handtalk,Accessibility,27,2026-12
+SiteSpect,A/B Testing,27,2026-12
+Deno,Web servers,27,2026-12
+Soisy,Buy now pay later,27,2026-12
+Umso,Page builders,27,2026-12
+Sleekplan,Issue trackers,27,2026-12
+StoreHippo,Ecommerce,27,2026-12
+Google Sites,CMS,27,2026-12
+Hyperspeed,Performance; Shopify apps,26,2026-12
+Akka HTTP,Web frameworks; Web servers,26,2026-12
+onpublix,CMS,26,2026-12
+SegmentStream,Analytics,26,2026-12
+Hi Platform,CRM,26,2026-12
+Salesforce Marketing Cloud Email Studio,Email,26,2026-12
+Fit Analytics,Personalisation,26,2026-12
+Autoketing Product Reviews,Reviews; Shopify apps,25,2026-12
+LiveHelp,CRM; Live chat,25,2026-12
+Inventrue,Ecommerce,25,2026-12
+Autoketing,Marketing automation,25,2026-12
+Shogun Landing Page Builder,Shopify apps,25,2026-12
+SuperLemon app,Shopify apps,25,2026-12
+AnyClip,Advertising,25,2026-12
+Brownie,CMS; Ecommerce,24,2026-12
+jComponent,JavaScript frameworks; JavaScript libraries,24,2026-12
+Eggplant,RUM,24,2026-12
+Projesoft,Ecommerce,24,2026-12
+Zeotap,Customer data platform,24,2026-12
+GlobalShopex,Cross border ecommerce,24,2026-12
+Adabra,Marketing automation,24,2026-12
+Bluestone PIM,Digital asset management,24,2026-12
+Payl8r,Buy now pay later; Payment processors,24,2026-12
+Cooladata,Customer data platform,24,2026-12
+Subrion,CMS,24,2026-12
+FlexCMP,CMS,23,2026-12
+Droxit,Accessibility,23,2026-12
+Solusquare OmniCommerce Cloud,Ecommerce,23,2026-12
+SQLite,Databases,23,2026-12
+VisiOpt,A/B Testing,23,2026-12
+cState,Issue trackers,23,2026-12
+Zuppler,Reservations & delivery,23,2026-12
+HetrixTools,Issue trackers,23,2026-12
+Synerise,Analytics,23,2026-12
+Bugzilla,Issue trackers,23,2026-12
+Invenio,DMS,23,2026-12
+Photoslurp,Content curation,23,2026-12
+ManyContacts,Marketing automation; Widgets,22,2026-12
+Phabricator,Development; Issue trackers,22,2026-12
+Brimble,PaaS,22,2026-12
+RedCart,Ecommerce,22,2026-12
+FluxBB,Message boards,22,2026-12
+StatusCast,Issue trackers,22,2026-12
+Verizon Media,Advertising,22,2026-12
+Solvvy,Live chat,22,2026-12
+DivideBuy,Buy now pay later; Payment processors,21,2026-12
+LinkMink,Affiliate programs; Analytics,21,2026-12
+HulkApps Product Reviews,Reviews; Shopify apps,21,2026-12
+Lede,CMS,21,2026-12
+Griddo,CMS,21,2026-12
+OTYS,Recruitment & staffing,21,2026-12
+Crobox,Widgets,21,2026-12
+Droz Bot,Live chat,21,2026-12
+Better Price,Shopify apps,21,2026-12
+CookieYes SDK,Cookie compliance,21,2026-12
+Brilliant Web-to-Lead,WordPress plugins,21,2026-12
+Google Wallet,Payment processors,21,2026-12
+iWeb,Editors,21,2026-12
+FontServer,Font scripts,21,2026-12
+Trac,Issue trackers,21,2026-12
+VAPTCHA,Security,21,2026-12
+OpenPay,Buy now pay later; Payment processors,20,2026-12
+ESW,Cross border ecommerce,20,2026-12
+Hushly,Marketing automation,20,2026-12
+Oracle Web Cache,Caching,20,2026-12
+Sematext Experience,RUM,20,2026-12
+Aegea,Blogs,20,2026-12
+Azure CDN,CDN; Caching,19,2026-12
+Telescope,CMS,19,2026-12
+Wowza Video Player,Video players,19,2026-12
+Silex,Page builders,19,2026-12
+Waveme,WordPress themes,19,2026-12
+RapidSec,Security,19,2026-12
+TeamBrain,Widgets,19,2026-12
+Reinvigorate,Analytics,19,2026-12
+Indexhibit,CMS,19,2026-12
+Uniconsent,Cookie compliance,19,2026-12
+SublimeVideo,Video players,19,2026-12
+JS Charts,JavaScript graphics,19,2026-12
+ClickOnce,Development,19,2026-12
+AiSpeed,Performance; Shopify apps,18,2026-12
+WARP Performance,Performance; WordPress plugins,18,2026-12
+Serendipity,Blogs; CMS,18,2026-12
+cgit,Miscellaneous,18,2026-12
+Keptify,Cart abandonment,18,2026-12
+Automatad,Advertising,18,2026-12
+Sellix,Ecommerce,18,2026-12
+Arya CMS,CMS,18,2026-12
+Danneo CMS,CMS,18,2026-12
+Picturepark,Digital asset management,18,2026-12
+AlumnIQ,Fundraising & donations,18,2026-12
+Myhkw player,Widgets,18,2026-12
+ZestMoney,Buy now pay later,18,2026-12
+Fleksa,Reservations & delivery,18,2026-12
+pirobase CMS,CMS,18,2026-12
+Bronto,Email; Marketing automation,17,2026-12
+Panelbear,Analytics; Issue trackers,17,2026-12
+Bread,Buy now pay later; Payment processors,17,2026-12
+Sub2Tech,Customer data platform,17,2026-12
+GX WebManager,CMS,17,2026-12
+React Bricks,CMS,17,2026-12
+Shortly,Shopify apps,17,2026-12
+Batflat,CMS,17,2026-12
+Fact Finder,Search engines,17,2026-12
+Juspay,Payment processors,17,2026-12
+Orankl,Reviews,17,2026-12
+Stylitics,Marketing automation,17,2026-12
+Fynd Platform,Ecommerce,17,2026-12
+TerriaJS,Maps,17,2026-12
+Cotonti,CMS,17,2026-12
+Twilio Authy,Authentication,17,2026-12
+TCAdmin,Hosting panels,17,2026-12
+vxe-table,JavaScript libraries,17,2026-12
+Colbass,Widgets,17,2026-12
+phpMyAdmin,Database managers,17,2026-12
+RapidSpike,Issue trackers; RUM,16,2026-12
+Coaster CMS,CMS,16,2026-12
+CPG Dragonfly,CMS,16,2026-12
+Hero,Livestreaming,16,2026-12
+LatitudePay,Buy now pay later,16,2026-12
+Sellsy,CRM,16,2026-12
+Titan,Advertising,16,2026-12
+SquirrelMail,Webmail,16,2026-12
+MysteryThemes News Portal Lite,WordPress themes,16,2026-12
+Efilli,Cookie compliance,16,2026-12
+Jenkins,CI,16,2026-12
+OpenWeb,Advertising,16,2026-12
+wap.store,Ecommerce,16,2026-12
+Combeenation,Personalisation,16,2026-12
+Enyo,JavaScript frameworks; Mobile frameworks,15,2026-12
+Airship,Analytics; Marketing automation,15,2026-12
+Maho,CMS; Ecommerce,15,2026-12
+Voracio,Ecommerce,15,2026-12
+Breinify,Personalisation,15,2026-12
+Bokun,Appointment scheduling; Widgets,15,2026-12
+Cluep,Advertising,15,2026-12
+JShop,Ecommerce,15,2026-12
+Justo,Ecommerce,15,2026-12
+AnswerDash,Widgets,15,2026-12
+WP Maintenance Mode,WordPress plugins,15,2026-12
+VIVVO,CMS,15,2026-12
+Amaya,Editors,15,2026-12
+OneAPM,Analytics,15,2026-12
+Protovis,JavaScript graphics,15,2026-12
+Virtuoso,Databases,15,2026-12
+Divido,Buy now pay later; Payment processors,14,2026-12
+WebHostUK,Hosting,14,2026-12
+Front-Commerce,Ecommerce frontends,14,2026-12
+Advally,Advertising,14,2026-12
+Cherokee,Web servers,14,2026-12
+Contently,Content curation,14,2026-12
+Koken,CMS,14,2026-12
+Deno Deploy,PaaS,14,2026-12
+FUDforum,Message boards,14,2026-12
+ForoshGostar,Ecommerce,14,2026-12
+PayBright,Buy now pay later; Payment processors,14,2026-12
+Sympa,Webmail,14,2026-12
+MantisBT,Issue trackers,14,2026-12
+CodeSandbox,Editors; Widgets,14,2026-12
+JobberBase,Miscellaneous; Recruitment & staffing,13,2026-12
+uMarketingSuite,Analytics; Personalisation,13,2026-12
+Roadiz CMS,Blogs; CMS,13,2026-12
+SpurIT Abandoned Cart Reminder,Cart abandonment; Shopify apps,13,2026-12
+Koala Framework,CMS; Web frameworks,13,2026-12
+5centsCDN,CDN,13,2026-12
+Inveon,Ecommerce,13,2026-12
+commercetools,Ecommerce,13,2026-12
+Engagio,Analytics,13,2026-12
+Fontify,Shopify apps,13,2026-12
+Caisy,CMS,13,2026-12
+PRONOTE,LMS,13,2026-12
+RCMS,CMS,13,2026-12
+Sniply,Content curation,13,2026-12
+Feedback Fish,Issue trackers,13,2026-12
+Spatie Support Bubble,Live chat,13,2026-12
+Matajer,Ecommerce,13,2026-12
+Public CMS,CMS,13,2026-12
+Airform,Form builders,13,2026-12
+Arena,Widgets,13,2026-12
+Barilliance,Cart abandonment; Personalisation,12,2026-12
+BrightInfo,A/B Testing; Marketing automation,12,2026-12
+AOLserver,Web servers,12,2026-12
+Commerce Server,Ecommerce,12,2026-12
+ip-label,Analytics,12,2026-12
+Segmanta,Surveys,12,2026-12
+InfernoJS,JavaScript frameworks,12,2026-12
+Typof,Ecommerce,12,2026-12
+bSecure,Payment processors,12,2026-12
+wisyCMS,CMS,12,2026-12
+Atlassian Bitbucket,Development,12,2026-12
+Progress MOVEit,Miscellaneous,12,2026-12
+MySiteNow,Page builders,12,2026-12
+YaBB,Message boards,12,2026-12
+Humm,Buy now pay later,12,2026-12
+Melis Platform,Blogs; CMS; Ecommerce; Marketing automation,11,2026-12
+Linx Impulse,Personalisation; Retargeting,11,2026-12
+Kapture CRM,CRM; Live chat,11,2026-12
+Omurga Sistemi,CMS,11,2026-12
+Depict,Personalisation,11,2026-12
+augmented-ui,UI frameworks,11,2026-12
+Arastta,Ecommerce,11,2026-12
+CrossBox,Webmail,11,2026-12
+Datatrics,Customer data platform,11,2026-12
+ExitIntel,Marketing automation,11,2026-12
+Mambo,CMS,11,2026-12
+FintechOS,User onboarding,11,2026-12
+ikiwiki,Wikis,11,2026-12
+Conversio,Analytics,11,2026-12
+SpeedSize,Performance,11,2026-12
+TypePad,Blogs,11,2026-12
+Facebook Pay,Payment processors,11,2026-12
+Advert Stream,Advertising,11,2026-12
+KPHP,Programming languages,11,2026-12
+Forte,Payment processors,11,2026-12
+Formaloo,Form builders,11,2026-12
+Shop Pay Installments,Buy now pay later,11,2026-12
+TiddlyWiki,CMS; Documentation; Message boards; Wikis,10,2026-12
+Boutiq,Livestreaming; Shopify apps,10,2026-12
+ContentBox,Blogs; CMS,10,2026-12
+Threekit,Augmented reality; Digital asset management,10,2026-12
+Elcodi,Ecommerce,10,2026-12
+Yaws,Web servers,10,2026-12
+Sorted Return,Returns,10,2026-12
+YouPay,Shopify apps,10,2026-12
+Amazon ECS,IaaS,10,2026-12
+Mavo,JavaScript libraries,10,2026-12
+T1 Comercios,Miscellaneous,10,2026-12
+T1 Envios,Shipping carriers,10,2026-12
+T1 Paginas,Ecommerce,10,2026-12
+T1 Pagos,Payment processors,10,2026-12
+Poloriz,Personalisation,10,2026-12
+Xpresslane,Payment processors,10,2026-12
+MDBootstrap WP theme,WordPress themes,10,2026-12
+SabaVision,Advertising,10,2026-12
+Indy,Web servers,10,2026-12
+MyBlogLog,Widgets,10,2026-12
+Livescale,Livestreaming; Shopify apps,9,2026-12
+Qubit,A/B Testing; Personalisation,9,2026-12
+SaaSquatch,Loyalty & rewards; Referral marketing,9,2026-12
+AsciiDoc,CMS; Editors; Programming languages,9,2026-12
+mobicred,Buy now pay later; Payment processors,9,2026-12
+Percussion,CMS,9,2026-12
+Air360,Analytics,9,2026-12
+Base44,CMS,9,2026-12
+Lume,Static site generator,9,2026-12
+Revv,Fundraising & donations,9,2026-12
+Apache JSPWiki,Wikis,9,2026-12
+Frontastic,Page builders,9,2026-12
+keep. archeevo,Digital asset management,9,2026-12
+thttpd,Web servers,9,2026-12
+gitweb,Development,9,2026-12
+Adcash,Advertising,9,2026-12
+ElkArte,Message boards,9,2026-12
+Olapic,Content curation,9,2026-12
+Jive,Miscellaneous,9,2026-12
+Grasp,Live chat,9,2026-12
+RainLoop,Webmail,9,2026-12
+Kemal,Web frameworks; Web servers,8,2026-12
+Visely,Personalisation; Shopify apps,8,2026-12
+Wair,Personalisation; Widgets,8,2026-12
+Mollom,Security,8,2026-12
+TomatoCart,Ecommerce,8,2026-12
+Redonner,Loyalty & rewards,8,2026-12
+Wix Answers,Live chat,8,2026-12
+FirstHive,Customer data platform,8,2026-12
+Kooomo,Ecommerce,8,2026-12
+Maxemail,Marketing automation,8,2026-12
+PayWhirl,Payment processors,8,2026-12
+Swagify,Analytics,8,2026-12
+mirrAR,Augmented reality,8,2026-12
+Beeswax,Advertising,8,2026-12
+WebsiteBaker,CMS,8,2026-12
+CppCMS,CMS,8,2026-12
+Nostra,Performance,8,2026-12
+With Reach,Cross border ecommerce,8,2026-12
+Dailymotion,Video players,8,2026-12
+Zoey,Ecommerce,8,2026-12
+JSEcoin,Cryptominers,8,2026-12
+HappyFox Helpdesk,CRM,8,2026-12
+NationBuilder,CMS; CRM,7,2026-12
+evoSeller,CRM; Marketing automation,7,2026-12
+SolidStart,Web frameworks; Web servers,7,2026-12
+Koa,Web frameworks; Web servers,7,2026-12
+Betty Blocks,Development; PaaS,7,2026-12
+Apptus,Personalisation,7,2026-12
+Lengow,Miscellaneous,7,2026-12
+Mongrel,Web servers,7,2026-12
+Paloma,Shopify apps,7,2026-12
+ATSHOP,Ecommerce,7,2026-12
+CoConstruct,Miscellaneous,7,2026-12
+Virtual Chat,Live chat,7,2026-12
+sNews,CMS,7,2026-12
+Dukaan,Ecommerce,7,2026-12
+ImpressCMS,CMS,7,2026-12
+TrafficGuard,Security,7,2026-12
+Salonist,Appointment scheduling,7,2026-12
+ZoodPay,Buy now pay later,7,2026-12
+Upvoty,Development,7,2026-12
+Carro,Shopify apps,7,2026-12
+Progress WS_FTP,Miscellaneous,7,2026-12
+Azure AD B2C,Authentication,7,2026-12
+Virtusize,Personalisation,7,2026-12
+Weblogic Server,Web servers,7,2026-12
+Noddus,Analytics; Marketing automation,7,2026-12
+FireApps Ali Reviews,Reviews; Shopify apps,6,2026-12
+Food-Ordering.co.uk,Ecommerce; Reservations & delivery,6,2026-12
+Avada Boost Sales,Shopify apps; Widgets,6,2026-12
+phpSQLiteCMS,CMS,6,2026-12
+ABOUT YOU Commerce Suite,Ecommerce,6,2026-12
+GotiPath,CDN,6,2026-12
+Scalefast,Ecommerce,6,2026-12
+Tangled Network,Hosting,6,2026-12
+SplittyPay,Buy now pay later,6,2026-12
+Meeting Scheduler,Appointment scheduling; Widgets,6,2026-12
+OpenText Web Solutions,CMS,6,2026-12
+Revieve,Personalisation,6,2026-12
+iPresta,Ecommerce,6,2026-12
+Artifactory,Development,6,2026-12
+Artifactory Web Server,Web servers,6,2026-12
+Fusion Ads,Advertising,6,2026-12
+Twilight CMS,CMS,6,2026-12
+Hubalz,Analytics,6,2026-12
+SNO Flex,WordPress themes,6,2026-12
+nghttpx - HTTP/2 proxy,Web servers,6,2026-12
+phpCMS,CMS,6,2026-12
+user.com,Analytics,6,2026-12
+The Arena Group,Advertising,6,2026-12
+Aksara CMS,CMS,6,2026-12
+Arreva,Fundraising & donations,6,2026-12
+Kibana,JavaScript graphics; Search engines,5,2026-12
+Proximis,Ecommerce; Widgets,5,2026-12
+Jilt plugin,Cart abandonment; WordPress plugins,5,2026-12
+Dotclear,CMS,5,2026-12
+Ensi,Ecommerce,5,2026-12
+Fat Zebra,Payment processors,5,2026-12
+Fireblade,CDN,5,2026-12
+HostEurope,Hosting,5,2026-12
+Rubedo,CMS,5,2026-12
+YNAP Ecommerce,Ecommerce,5,2026-12
+Limepay,Buy now pay later,5,2026-12
+Selldone,Ecommerce,5,2026-12
+Strapdown.js,JavaScript frameworks,5,2026-12
+Cecil,Static site generator,5,2026-12
+Proxmox VE,Containers,5,2026-12
+XAMPP,Web servers,5,2026-12
+Eloomi,LMS,5,2026-12
+Meebo,Widgets,5,2026-12
+Returnly,Returns,5,2026-12
+TWiki,Wikis,5,2026-12
+Taiga,Issue trackers,5,2026-12
+Zabbix,Miscellaneous,5,2026-12
+hantana,Analytics,5,2026-12
+PayGreen,Payment processors,5,2026-12
+XMB,Message boards,5,2026-12
+Saleor,Ecommerce,5,2026-12
